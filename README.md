@@ -9,7 +9,7 @@
 </p>
 
 **Brain or Prior: An Attribute-Level Audit of Hallucination in EEG-to-Image Reconstruction**
-Md. Abu Sayem, Redwan Sharafat Kabir
+Md. Abu Sayem
 
 EEG-to-image models now produce strikingly realistic pictures. Realism, however, is not evidence: a diffusion prior can paint a convincing dog from nothing more than the word "dog". This repository audits **which visual attributes in a reconstruction actually come from the EEG and which are supplied by the generative prior**, for a research-grade 63-channel dataset and a consumer-grade 32-channel dataset recorded on the same images.
 
@@ -49,21 +49,22 @@ EEG-Image-Hallucination-Audit/
 ├── results/          all summary tables (CSV)
 ├── figures/          paper figures (PNG)
 ├── data/annotations/ manual annotations from both raters (CSV, CC BY 4.0)
-├── assets/           README graphics
-└── docs/             annotation guidelines and codebook
+└── assets/           README graphics
 ```
 
 ## Reproducing
 
-| Notebook | Purpose | Accelerator | Time |
+| Notebook | Purpose | Accelerator (Kaggle) | Runtime |
 |---|---|---|---|
-| NB1a | THINGS-EEG2 loading and averaging | None | ~20 min |
-| NB1b | Alljoined-1.6M loading, mapping and QC | None | ~1 h |
-| NB2 | Automatic attributes and annotation templates | T4 | ~1 h |
-| NB3 | Attribute decoding (probes, time, electrodes) | None | ~9 h |
-| NB4 | Decoder and reconstructions | T4 | ~6 h |
-| NB5 | Hallucination audit | T4 | ~1 h |
-| NB6 | Statistics and figures | None | ~15 min |
+| NB1a | THINGS-EEG2 loading and averaging | None (CPU) | 10 min 48 s |
+| NB1b | Alljoined-1.6M loading, mapping and QC | None (CPU) | 49 min 29 s |
+| NB2 | Automatic attributes and annotation templates | GPU T4 ×2 | 7 min 7 s |
+| NB3 | Attribute decoding (probes, time, electrodes) | GPU T4 ×2 | 10 h 2 min 57 s |
+| NB4 | Decoder and reconstructions | GPU T4 ×2 | 8 h 23 min 29 s |
+| NB5 | Hallucination audit | GPU T4 ×2 | 30 min 44 s |
+| NB6 | Statistics and figures | GPU T4 ×2 | 6 min 52 s |
+
+Runtimes are from the final Kaggle runs; NB2 reused cached attributes in its final run.
 
 Alljoined-1.6M is gated on Hugging Face: accept its terms and add your token as the Kaggle secret `HF_TOKEN`. Each notebook takes the previous notebook's output as a Kaggle input.
 
@@ -78,7 +79,7 @@ Alljoined-1.6M is gated on Hugging Face: accept its terms and add your token as 
 ```bibtex
 @misc{sayem2026brainorprior,
   title  = {Brain or Prior: An Attribute-Level Audit of Hallucination in EEG-to-Image Reconstruction},
-  author = {Sayem, Md. Abu and Kabir, Redwan Sharafat},
+  author = {Sayem, Md. Abu},
   year   = {2026},
   note   = {Preprint in preparation},
   url    = {https://github.com/ASAbuSayem/EEG-Image-Hallucination-Audit}
