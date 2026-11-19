@@ -1,0 +1,1201 @@
+﻿ann_id,page,concept,m_count,m_clutter,m_colour,m_scene,m_cropped,m_animate,m_natural,note,gid
+A0001,1,fur coat,4+,high,white,scene,yes,no,man-made,,5692
+A0002,1,thorn,4+,low,purple,object,yes,yes,natural,,14690
+A0003,1,hockey stick,2-3,low,white,object,yes,no,man-made,,6888
+A0004,1,yo-yo,2-3,low,red,object,no,no,man-made,,16475
+A0005,1,horse,1,low,black,scene,no,yes,natural,,7022
+A0006,1,keyhole,1,low,brown,object,no,no,man-made,,7684
+A0007,1,corkscrew,1,low,black,object,no,no,man-made,,3608
+A0008,1,swan,2-3,low,white,scene,no,yes,natural,,14154
+A0009,1,flip flop,2-3,medium,white,object,no,no,man-made,,5385
+A0010,1,enchilada,2-3,medium,orange,object,no,no,man-made,,4847
+A0011,1,snake,1,high,black,scene,no,yes,natural,,13098
+A0012,1,stair,4+,low,brown,scene,yes,no,man-made,,13611
+A0013,1,gearshift,1,low,black,scene,no,no,man-made,,5861
+A0014,1,urn,1,low,white,object,no,no,man-made,,15583
+A0015,1,breadstick,4+,low,beige,object,no,no,man-made,,1733
+A0016,1,skirt,1,medium,white,scene,no,no,man-made,,12930
+A0017,1,solar panel,4+,low,blue,scene,yes,no,man-made,,13244
+A0018,1,top hat,1,medium,black,object,no,no,man-made,,16726
+A0019,1,blimp,1,low,white,scene,no,no,man-made,,1246
+A0020,1,dishwashing liquid,1,low,white,object,no,no,man-made,,4283
+A0021,2,doorknocker,1,low,brown,object,no,no,man-made,,4466
+A0022,2,inkwell,1,low,brown,object,no,no,man-made,,7315
+A0023,2,blimp,1,low,white,scene,no,no,man-made,,1249
+A0024,2,cruise ship,1,medium,white,scene,yes,no,man-made,,16598
+A0025,2,patty,2-3,medium,red,object,no,no,man-made,,9966
+A0026,2,souffle,1,low,beige,object,no,no,man-made,,13295
+A0027,2,handbrake,1,low,black,scene,no,no,man-made,,16632
+A0028,2,bread,2-3,low,brown,object,no,no,man-made,,16561
+A0029,2,antelope,1,low,brown,scene,no,yes,natural,,16541
+A0030,2,sauerkraut,4+,low,beige,object,no,no,man-made,,12080
+A0031,2,milkshake,1,low,pink,object,no,no,man-made,,8881
+A0032,2,chalice,1,low,yellow,object,no,no,man-made,,2658
+A0033,2,tricycle,1,medium,red,scene,no,no,man-made,,15237
+A0034,2,dogfood,4+,low,brown,object,no,no,man-made,,4326
+A0035,2,anchor,1,medium,brown,scene,no,no,man-made,,202
+A0036,2,hockey stick,2-3,low,brown,scene,yes,no,man-made,,6880
+A0037,2,hummingbird,1,low,green,object,no,yes,natural,,16636
+A0038,2,air pump,1,low,black,object,no,no,man-made,,67
+A0039,2,pickle,4+,low,green,object,no,no,man-made,,10337
+A0040,2,hyena,1,low,beige,object,no,yes,natural,,7183
+A0041,3,fur coat,1,low,beige,object,no,no,man-made,,5698
+A0042,3,hot chocolate,2-3,low,brown,object,no,no,man-made,,7076
+A0043,3,tweezers,2-3,low,grey,object,yes,no,man-made,,15494
+A0044,3,corkscrew,1,low,brown,object,no,no,man-made,,3600
+A0045,3,tuning fork,4+,low,white,object,no,no,man-made,,15394
+A0046,3,gas mask,1,medium,green,object,no,no,man-made,,5780
+A0047,3,platypus,1,medium,brown,object,yes,yes,natural,,10619
+A0048,3,coffeemaker,1,low,black,scene,no,no,man-made,,16588
+A0049,3,clipboard,1,low,white,object,no,no,man-made,,3119
+A0050,3,incubator,1,medium,beige,scene,no,no,man-made,,7284
+A0051,3,motherboard,1,medium,green,object,no,no,man-made,,9075
+A0052,3,petal,4+,low,pink,object,no,yes,natural,,10260
+A0053,3,sauerkraut,4+,medium,beige,scene,no,no,man-made,,12088
+A0054,3,bow1,1,low,red,object,no,no,man-made,,1548
+A0055,3,dishwashing liquid,1,low,green,object,no,no,man-made,,4280
+A0056,3,firetruck,1,high,red,scene,yes,no,man-made,,5215
+A0057,3,vial,1,low,brown,object,no,no,man-made,,15691
+A0058,3,door,1,medium,red,scene,no,no,man-made,,4429
+A0059,3,bullet,1,low,yellow,object,no,no,man-made,,16565
+A0060,3,incubator,1,medium,beige,scene,no,no,man-made,,7288
+A0061,4,mussel,4+,high,black,object,yes,no,man-made,,16659
+A0062,4,flip flop,2-3,medium,white,scene,no,no,man-made,,5381
+A0063,4,coil,1,medium,grey,object,no,no,man-made,,3352
+A0064,4,fingerprint,1,low,grey,object,no,no,natural,,5142
+A0065,4,bun,1,low,beige,object,no,no,man-made,,16566
+A0066,4,reel,4+,low,grey,object,no,no,man-made,,11507
+A0067,4,firetruck,1,medium,red,scene,yes,no,man-made,,5214
+A0068,4,dalmatian,1,medium,white,scene,no,yes,natural,,16602
+A0069,4,paper bag,4+,low,brown,object,no,no,man-made,,9841
+A0070,4,station wagon,1,medium,red,scene,no,no,man-made,,16711
+A0071,4,canoe,2-3,medium,white,scene,no,no,man-made,,2325
+A0072,4,bucket,1,low,turquoise,object,yes,no,man-made,,1864
+A0073,4,pedal,1,medium,black,object,yes,no,man-made,,10057
+A0074,4,origami,2-3,low,pink,object,no,no,man-made,,9575
+A0075,4,tricycle,1,medium,red,scene,no,no,man-made,,15231
+A0076,4,yo-yo,1,low,red,object,no,no,man-made,,16473
+A0077,4,jelly bean,4+,high,red,object,no,no,man-made,,16640
+A0078,4,muffin,2-3,low,yellow,object,no,no,man-made,,9173
+A0079,4,chess piece,4+,high,brown,object,no,no,man-made,,2789
+A0080,4,wasp,1,medium,black,scene,no,yes,natural,,15905
+A0081,5,purse,1,medium,green,scene,yes,no,man-made,,16685
+A0082,5,seaplane,1,medium,white,scene,no,no,man-made,,12370
+A0083,5,cart,1,medium,brown,scene,no,no,man-made,,16570
+A0084,5,chalice,1,low,yellow,object,no,no,man-made,,2659
+A0085,5,muffin,4+,medium,brown,scene,no,no,man-made,,9179
+A0086,5,knob,2-3,low,white,object,no,no,man-made,,7786
+A0087,5,incubator,1,medium,white,object,no,no,man-made,,7286
+A0088,5,flip flop,2-3,low,black,object,no,no,man-made,,5384
+A0089,5,jukebox,1,medium,red,scene,yes,no,man-made,,16641
+A0090,5,jug,1,low,brown,object,no,no,man-made,,7525
+A0091,5,doorknocker,1,low,brown,object,no,no,man-made,,4467
+A0092,5,caviar,4+,low,black,object,no,no,man-made,,2550
+A0093,5,chess piece,1,low,brown,object,no,no,man-made,,2788
+A0094,5,paint,2-3,low,red,object,no,no,man-made,,9698
+A0095,5,gondola,4+,medium,blue,scene,no,no,man-made,,16624
+A0096,5,yo-yo,1,low,black,object,no,no,man-made,,16470
+A0097,5,train car,1,medium,red,scene,yes,no,man-made,,15123
+A0098,5,fox,1,medium,orange,scene,no,yes,natural,,5600
+A0099,5,strawberry,1,low,red,object,no,no,natural,,16713
+A0100,5,lifesaver,1,medium,red,scene,yes,no,man-made,,8161
+A0101,6,chalice,1,medium,brown,scene,yes,no,man-made,,2652
+A0102,6,book,1,low,beige,object,yes,no,man-made,,1466
+A0103,6,train car,1,medium,red,scene,yes,no,man-made,,15120
+A0104,6,thorn,2-3,low,green,object,no,yes,natural,,14698
+A0105,6,milkshake,1,low,beige,object,no,no,man-made,,8889
+A0106,6,pinball,1,high,blue,object,no,no,man-made,,10416
+A0107,6,bottle opener,1,low,brown,object,no,no,man-made,,16559
+A0108,6,pheasant,1,medium,brown,scene,no,yes,natural,,16672
+A0109,6,tape recorder,1,low,black,object,no,no,man-made,,16719
+A0110,6,skirt,1,low,grey,object,yes,no,man-made,,12939
+A0111,6,pepperoni,4+,low,orange,object,no,no,man-made,,10212
+A0112,6,souffle,2-3,medium,brown,scene,no,no,man-made,,13297
+A0113,6,wasp,1,low,black,object,no,yes,natural,,15901
+A0114,6,rain gauge,1,medium,grey,scene,no,no,man-made,,11312
+A0115,6,pecan,4+,medium,brown,object,no,no,natural,,10043
+A0116,6,snake,1,high,brown,scene,no,yes,natural,,13099
+A0117,6,corkscrew,1,low,brown,object,no,no,man-made,,3601
+A0118,6,fishbowl,1,medium,grey,scene,no,no,man-made,,5269
+A0119,6,ratchet,1,low,grey,object,no,no,man-made,,11384
+A0120,6,headrest,1,medium,beige,scene,no,no,man-made,,6747
+A0121,7,enchilada,4+,medium,orange,object,no,no,man-made,,4846
+A0122,7,yo-yo,1,low,blue,object,no,no,man-made,,16479
+A0123,7,weed,4+,high,green,scene,yes,yes,natural,,16073
+A0124,7,corkscrew,1,low,brown,object,no,no,man-made,,3606
+A0125,7,jet,2-3,low,grey,object,yes,no,man-made,,7460
+A0126,7,okra,4+,low,green,object,no,yes,natural,,16661
+A0127,7,tuning fork,1,low,black,object,no,no,man-made,,15392
+A0128,7,nightstand,1,medium,brown,scene,no,no,man-made,,16660
+A0129,7,train car,1,medium,black,scene,no,no,man-made,,15129
+A0130,7,wasp,1,medium,yellow,scene,no,yes,natural,,15902
+A0131,7,door,2-3,low,yellow,object,no,no,man-made,,4421
+A0132,7,tuning fork,4+,medium,black,object,no,no,man-made,,15397
+A0133,7,weed,1,medium,green,scene,no,yes,natural,,16078
+A0134,7,chalice,1,low,yellow,object,no,no,man-made,,2656
+A0135,7,croissant,2-3,low,beige,object,no,no,man-made,,16596
+A0136,7,pie,1,medium,beige,scene,no,no,man-made,,16674
+A0137,7,sweet potato,2-3,low,orange,object,no,no,natural,,14199
+A0138,7,cow,4+,medium,brown,scene,no,yes,natural,,3745
+A0139,7,caviar,4+,low,yellow,object,no,no,man-made,,2553
+A0140,7,tea,1,low,brown,object,no,no,man-made,,14517
+A0141,8,blimp,1,medium,white,scene,no,no,man-made,,1242
+A0142,8,chess piece,4+,high,brown,object,no,no,man-made,,2780
+A0143,8,weed,4+,medium,green,scene,yes,yes,natural,,16072
+A0144,8,hinge,1,low,grey,object,no,no,man-made,,6844
+A0145,8,tricycle,1,medium,red,scene,yes,no,man-made,,15230
+A0146,8,headrest,1,low,grey,object,no,no,man-made,,6740
+A0147,8,inkwell,1,low,grey,object,no,no,man-made,,7311
+A0148,8,hockey stick,1,low,blue,object,no,no,man-made,,6885
+A0149,8,urn,1,medium,white,scene,no,no,man-made,,15588
+A0150,8,rug,1,low,red,object,no,no,man-made,,16692
+A0151,8,orangutan,2-3,medium,orange,scene,yes,yes,natural,,9553
+A0152,8,cow,4+,medium,brown,scene,no,yes,natural,,3748
+A0153,8,slingshot,1,low,brown,object,no,no,man-made,,16707
+A0154,8,weed,4+,medium,green,scene,no,yes,natural,,16075
+A0155,8,avocado,2-3,low,green,object,no,no,natural,,417
+A0156,8,fur coat,1,medium,beige,scene,no,no,man-made,,5690
+A0157,8,fingerprint,2-3,low,grey,object,no,no,natural,,5149
+A0158,8,hockey stick,1,low,black,object,no,no,man-made,,6887
+A0159,8,tuning fork,4+,low,beige,object,no,no,man-made,,15399
+A0160,8,spatula,1,medium,orange,scene,yes,no,man-made,,16709
+A0161,9,headrest,1,low,brown,object,no,no,man-made,,6743
+A0162,9,minivan,1,medium,grey,scene,no,no,man-made,,16654
+A0163,9,fox,1,medium,orange,scene,no,yes,natural,,5608
+A0164,9,bucket,2-3,low,blue,scene,yes,no,man-made,,1861
+A0165,9,centerpiece,1,high,white,scene,no,yes,natural,,2605
+A0166,9,letter opener,1,low,grey,object,no,no,man-made,,8115
+A0167,9,fishbowl,1,low,green,object,no,no,man-made,,5264
+A0168,9,fingerprint,2-3,low,grey,object,no,no,natural,,5147
+A0169,9,sweet potato,2-3,low,brown,object,no,no,natural,,14197
+A0170,9,hyena,1,medium,brown,scene,no,yes,natural,,7181
+A0171,9,wine,2-3,medium,red,scene,no,no,man-made,,16738
+A0172,9,urn,1,low,black,object,no,no,man-made,,15580
+A0173,9,platypus,1,medium,brown,scene,yes,yes,natural,,10612
+A0174,9,orchid,1,low,yellow,object,no,yes,natural,,16665
+A0175,9,incubator,1,medium,beige,scene,no,no,man-made,,7283
+A0176,9,kneepad,2-3,medium,black,scene,no,no,man-made,,16643
+A0177,9,platypus,1,medium,brown,scene,yes,yes,natural,,10618
+A0178,9,flip flop,2-3,low,turquoise,object,no,no,man-made,,5382
+A0179,9,spool,4+,low,beige,object,no,no,man-made,,13484
+A0180,9,ski pole,1,medium,orange,scene,yes,no,man-made,,12916
+A0181,10,dishwashing liquid,1,medium,orange,scene,no,no,man-made,,4285
+A0182,10,petal,4+,low,pink,object,no,yes,natural,,10263
+A0183,10,volleyball,1,low,blue,object,no,no,man-made,,16732
+A0184,10,knob,4+,low,black,object,no,no,man-made,,7789
+A0185,10,paperweight,1,medium,green,scene,no,no,man-made,,16669
+A0186,10,train car,1,medium,red,scene,no,no,man-made,,15125
+A0187,10,horse,1,low,blue,object,no,no,man-made,,7020
+A0188,10,door,1,medium,brown,scene,no,yes,natural,,4425
+A0189,10,muffin,2-3,low,yellow,object,no,no,man-made,,9172
+A0190,10,stethoscope,1,low,black,object,no,no,man-made,,16712
+A0191,10,recorder,1,low,black,object,no,no,man-made,,16688
+A0192,10,tea,1,high,brown,scene,no,no,man-made,,14516
+A0193,10,hot chocolate,2-3,medium,brown,scene,no,no,man-made,,7075
+A0194,10,souffle,2-3,medium,brown,object,no,no,man-made,,13292
+A0195,10,weed,4+,medium,green,scene,no,yes,natural,,16071
+A0196,10,souffle,1,low,beige,object,no,no,man-made,,13296
+A0197,10,windshield,1,medium,grey,scene,no,no,man-made,,16737
+A0198,10,tweezers,1,low,brown,object,no,no,man-made,,15496
+A0199,10,thorn,4+,high,brown,scene,no,yes,natural,,14699
+A0200,10,collar,1,low,black,object,no,no,man-made,,3387
+A0201,11,sauerkraut,1,medium,beige,object,no,no,man-made,,12089
+A0202,11,breadstick,4+,medium,beige,object,no,no,man-made,,1734
+A0203,11,vial,4+,low,brown,object,no,no,man-made,,15695
+A0204,11,sweet potato,4+,high,brown,object,no,no,natural,,14195
+A0205,11,orange,4+,low,orange,object,no,no,natural,,16664
+A0206,11,cow,1,medium,brown,scene,no,yes,natural,,3747
+A0207,11,enchilada,4+,medium,orange,scene,no,no,man-made,,4848
+A0208,11,knob,1,low,white,object,no,no,man-made,,7780
+A0209,11,book,2-3,medium,white,object,no,no,man-made,,1461
+A0210,11,coat,1,low,grey,object,no,no,man-made,,16584
+A0211,11,headrest,1,medium,grey,scene,no,no,man-made,,6748
+A0212,11,hammer,1,medium,brown,object,no,no,man-made,,16631
+A0213,11,marijuana,1,medium,green,scene,no,yes,natural,,16651
+A0214,11,anchor,1,medium,black,scene,no,no,man-made,,201
+A0215,11,chalice,1,low,green,object,no,no,man-made,,2650
+A0216,11,caviar,4+,low,brown,object,no,no,man-made,,2557
+A0217,11,gas mask,4+,medium,black,object,no,no,man-made,,5785
+A0218,11,casserole,1,medium,beige,scene,no,no,man-made,,2505
+A0219,11,record,4+,low,black,object,no,no,man-made,,11475
+A0220,11,orangutan,1,medium,brown,scene,no,yes,natural,,9550
+A0221,12,book,4+,medium,red,scene,no,no,man-made,,1460
+A0222,12,dogfood,4+,low,brown,object,no,no,man-made,,4325
+A0223,12,doorknocker,1,low,black,object,no,no,man-made,,4469
+A0224,12,stair,4+,low,grey,object,no,no,man-made,,13613
+A0225,12,dogfood,4+,low,brown,object,no,no,man-made,,4324
+A0226,12,pepperoni,4+,medium,orange,object,no,no,man-made,,10214
+A0227,12,fox,1,medium,orange,scene,no,yes,natural,,5609
+A0228,12,horn,4+,low,grey,object,no,no,man-made,,7016
+A0229,12,hawk,1,medium,brown,scene,no,yes,natural,,6671
+A0230,12,headrest,1,medium,beige,scene,no,no,man-made,,6741
+A0231,12,patty,2-3,low,red,object,no,no,man-made,,9962
+A0232,12,patty,2-3,low,red,object,no,no,man-made,,9968
+A0233,12,footprint,1,low,grey,object,no,no,natural,,5559
+A0234,12,footprint,1,medium,brown,scene,no,no,natural,,5558
+A0235,12,dogfood,4+,medium,brown,scene,no,no,man-made,,4328
+A0236,12,saddle,1,medium,brown,scene,no,no,man-made,,11904
+A0237,12,jet,4+,low,black,object,no,no,man-made,,7462
+A0238,12,seagull,1,medium,white,scene,no,yes,natural,,16700
+A0239,12,caviar,4+,medium,black,object,no,no,man-made,,2555
+A0240,12,record,1,low,black,object,no,no,man-made,,11472
+A0241,13,hinge,1,medium,grey,scene,no,no,man-made,,6845
+A0242,13,glove,2-3,low,blue,object,no,no,man-made,,16622
+A0243,13,ear,1,low,beige,object,no,yes,natural,,4691
+A0244,13,sweet potato,2-3,low,orange,object,no,no,natural,,14194
+A0245,13,gas mask,1,medium,black,object,no,no,man-made,,5781
+A0246,13,paint,2-3,medium,red,object,no,no,man-made,,9692
+A0247,13,centerpiece,1,high,white,scene,no,yes,natural,,2604
+A0248,13,casserole,1,medium,orange,object,no,no,man-made,,2504
+A0249,13,thorn,4+,high,green,scene,no,yes,natural,,14696
+A0250,13,petal,4+,low,pink,object,no,yes,natural,,10265
+A0251,13,seaplane,1,low,white,object,no,no,man-made,,12373
+A0252,13,onion,2-3,low,purple,object,no,no,natural,,16663
+A0253,13,tuning fork,4+,medium,grey,object,no,no,man-made,,15395
+A0254,13,pedal,2-3,low,black,object,no,no,man-made,,10053
+A0255,13,hyena,1,low,brown,scene,no,yes,natural,,7186
+A0256,13,petal,4+,low,white,object,no,yes,natural,,10261
+A0257,13,ear,1,low,beige,object,no,yes,natural,,4698
+A0258,13,rain gauge,1,medium,grey,scene,no,no,man-made,,11316
+A0259,13,tricycle,1,medium,red,scene,no,no,man-made,,15239
+A0260,13,ski pole,1,low,black,object,no,no,man-made,,12912
+A0261,14,cloak,1,medium,black,scene,yes,no,man-made,,3148
+A0262,14,letter opener,1,medium,grey,object,no,no,man-made,,8111
+A0263,14,hinge,1,low,black,object,no,no,man-made,,6843
+A0264,14,pajamas,1,low,blue,object,yes,no,man-made,,16667
+A0265,14,cleat,2-3,low,green,object,no,no,man-made,,16582
+A0266,14,paint,4+,medium,orange,object,no,no,man-made,,9699
+A0267,14,wok,1,low,black,object,no,no,man-made,,16739
+A0268,14,hot chocolate,1,low,brown,object,yes,no,man-made,,7079
+A0269,14,block,4+,medium,beige,object,no,no,man-made,,1283
+A0270,14,keyhole,1,low,brown,object,no,no,man-made,,7680
+A0271,14,paint,1,low,blue,object,no,no,man-made,,9697
+A0272,14,tomato sauce,1,medium,red,object,no,no,man-made,,16723
+A0273,14,vial,2-3,medium,white,object,no,no,man-made,,15699
+A0274,14,jug,1,low,green,object,no,no,man-made,,7529
+A0275,14,hyena,1,medium,grey,scene,no,yes,natural,,7185
+A0276,14,hamburger,2-3,medium,brown,scene,no,no,man-made,,16630
+A0277,14,solar panel,4+,medium,blue,scene,yes,no,man-made,,13241
+A0278,14,souffle,1,low,white,object,no,no,man-made,,13298
+A0279,14,pinball,1,high,red,object,no,no,man-made,,10412
+A0280,14,fingerprint,1,low,grey,object,no,no,natural,,5143
+A0281,15,pepperoni,2-3,low,red,object,no,no,man-made,,10213
+A0282,15,french horn,1,medium,brown,object,no,no,man-made,,16619
+A0283,15,cookie,4+,low,brown,object,no,no,man-made,,16589
+A0284,15,stair,4+,low,brown,object,no,no,man-made,,13615
+A0285,15,stair,4+,low,brown,object,no,no,man-made,,13619
+A0286,15,fishbowl,1,medium,grey,scene,no,no,man-made,,5265
+A0287,15,pecan,4+,low,brown,object,no,no,natural,,10049
+A0288,15,swan,1,medium,white,scene,yes,yes,natural,,14159
+A0289,15,tricycle,1,medium,red,scene,no,no,man-made,,15233
+A0290,15,blimp,1,low,white,object,no,no,man-made,,1243
+A0291,15,dogfood,4+,high,orange,object,no,no,man-made,,4329
+A0292,15,flip flop,2-3,medium,blue,scene,no,no,man-made,,5386
+A0293,15,bush,4+,medium,green,scene,no,yes,natural,,16567
+A0294,15,baton4,1,low,yellow,object,no,no,man-made,,16549
+A0295,15,block,4+,medium,blue,scene,no,no,man-made,,1286
+A0296,15,music box,1,medium,black,scene,no,no,man-made,,16658
+A0297,15,vial,1,low,brown,object,no,no,man-made,,15692
+A0298,15,sauerkraut,1,medium,white,scene,no,no,man-made,,12083
+A0299,15,urn,1,medium,beige,scene,no,no,man-made,,15585
+A0300,15,hyena,2-3,medium,brown,scene,no,yes,natural,,7189
+A0301,16,blowtorch,1,low,red,object,no,no,man-made,,16555
+A0302,16,clipboard,1,medium,beige,object,no,no,man-made,,3118
+A0303,16,train car,1,medium,purple,scene,no,no,man-made,,15126
+A0304,16,vial,1,medium,white,object,no,no,man-made,,15698
+A0305,16,solar panel,4+,medium,blue,scene,yes,no,man-made,,13249
+A0306,16,hawk,1,medium,brown,scene,no,yes,natural,,6678
+A0307,16,swan,1,low,white,object,no,yes,natural,,14156
+A0308,16,fox,1,medium,orange,scene,no,yes,natural,,5603
+A0309,16,pepperoni,4+,low,red,object,no,no,man-made,,10218
+A0310,16,pedal,1,medium,black,object,no,no,man-made,,10058
+A0311,16,boat,1,low,blue,scene,no,no,man-made,,16556
+A0312,16,corkscrew,1,low,brown,object,no,no,man-made,,3602
+A0313,16,ski pole,2-3,low,grey,object,no,no,man-made,,12917
+A0314,16,air pump,1,medium,red,scene,no,no,man-made,,68
+A0315,16,wasp,2-3,medium,yellow,object,no,yes,natural,,15906
+A0316,16,aircraft carrier,1,medium,grey,scene,yes,no,man-made,,16540
+A0317,16,train car,1,medium,red,scene,no,no,man-made,,15121
+A0318,16,fox,1,medium,orange,scene,no,yes,natural,,5605
+A0319,16,book,2-3,medium,beige,scene,no,no,man-made,,1468
+A0320,16,pogo stick,1,medium,black,scene,no,no,man-made,,10699
+A0321,17,weed,4+,medium,green,scene,yes,yes,natural,,16079
+A0322,17,inkwell,1,low,brown,object,no,no,man-made,,7318
+A0323,17,coil,4+,high,grey,object,no,no,man-made,,3355
+A0324,17,seed,4+,medium,brown,object,no,no,natural,,16702
+A0325,17,gas mask,4+,medium,black,object,no,no,man-made,,5782
+A0326,17,lumber,4+,medium,brown,object,no,no,man-made,,8392
+A0327,17,fur coat,1,low,grey,scene,no,no,man-made,,5695
+A0328,17,rooster,1,medium,orange,scene,no,yes,natural,,16691
+A0329,17,record,1,low,black,object,no,no,man-made,,11476
+A0330,17,hawk,1,low,brown,object,no,yes,natural,,6679
+A0331,17,mannequin,2-3,medium,beige,scene,no,no,man-made,,8578
+A0332,17,hinge,1,low,white,object,no,no,man-made,,6842
+A0333,17,sled,1,medium,brown,scene,yes,no,man-made,,16704
+A0334,17,scooter,1,low,black,object,no,no,man-made,,16699
+A0335,17,ferry,1,medium,white,scene,no,no,man-made,,16614
+A0336,17,tweezers,1,low,grey,object,no,no,man-made,,15495
+A0337,17,keyhole,1,low,brown,object,no,no,man-made,,7689
+A0338,17,doorknocker,1,low,grey,object,no,no,man-made,,4461
+A0339,17,motherboard,1,low,green,object,no,no,man-made,,9076
+A0340,17,fishbowl,1,medium,green,scene,no,no,man-made,,5266
+A0341,18,cleaver,1,low,grey,object,no,no,man-made,,16583
+A0342,18,urn,1,medium,green,scene,no,no,man-made,,15586
+A0343,18,sauerkraut,1,medium,beige,object,no,no,man-made,,12084
+A0344,18,petal,1,low,red,object,no,yes,natural,,10267
+A0345,18,bow1,1,medium,pink,object,no,no,man-made,,1542
+A0346,18,skirt,1,medium,white,scene,no,no,man-made,,12933
+A0347,18,raspberry,1,medium,red,object,no,no,natural,,16687
+A0348,18,cow,1,medium,white,scene,no,yes,natural,,3744
+A0349,18,wasp,1,low,black,object,no,yes,natural,,15908
+A0350,18,canoe,1,low,white,object,no,no,man-made,,2320
+A0351,18,centerpiece,1,high,white,scene,no,yes,natural,,2608
+A0352,18,coil,1,low,brown,object,no,no,man-made,,3359
+A0353,18,dogfood,4+,low,brown,object,no,no,man-made,,4327
+A0354,18,seaplane,1,medium,white,scene,no,no,man-made,,12375
+A0355,18,fingerprint,1,medium,grey,scene,no,no,natural,,5144
+A0356,18,lumber,4+,high,brown,object,no,no,man-made,,8399
+A0357,18,petal,4+,low,pink,object,no,yes,natural,,10262
+A0358,18,crab,1,medium,orange,scene,no,yes,natural,,16592
+A0359,18,bonnet,1,low,beige,object,no,no,man-made,,16558
+A0360,18,grasshopper,1,medium,green,scene,no,yes,natural,,16628
+A0361,19,vise,1,medium,brown,object,no,no,man-made,,16731
+A0362,19,suit,1,medium,black,scene,yes,no,man-made,,16715
+A0363,19,thorn,4+,medium,brown,object,no,yes,natural,,14691
+A0364,19,paint,4+,medium,red,object,no,no,man-made,,9690
+A0365,19,canoe,1,medium,white,scene,no,no,man-made,,2328
+A0366,19,coverall,1,medium,grey,scene,yes,no,man-made,,16591
+A0367,19,paint,4+,high,brown,object,no,no,man-made,,9691
+A0368,19,train car,1,medium,grey,scene,no,no,man-made,,15122
+A0369,19,basil,1,medium,green,scene,yes,yes,natural,,16546
+A0370,19,collar,1,medium,pink,object,no,no,man-made,,3389
+A0371,19,jet,1,low,white,object,no,no,man-made,,7463
+A0372,19,cloak,1,medium,blue,scene,yes,no,man-made,,3146
+A0373,19,fishbowl,1,medium,green,object,no,no,man-made,,5261
+A0374,19,centerpiece,2-3,medium,red,scene,no,yes,natural,,2609
+A0375,19,block,4+,medium,green,scene,no,no,man-made,,1281
+A0376,19,possum,1,medium,beige,scene,no,yes,natural,,16681
+A0377,19,firetruck,1,high,red,scene,yes,no,man-made,,5213
+A0378,19,platypus,1,medium,brown,scene,no,yes,natural,,10616
+A0379,19,pedal,1,medium,black,object,no,no,man-made,,10051
+A0380,19,muffin,2-3,medium,brown,object,no,no,man-made,,9177
+A0381,20,lifesaver,1,low,red,object,yes,no,man-made,,8163
+A0382,20,ear,1,low,beige,object,no,yes,natural,,4692
+A0383,20,pigeon,1,medium,grey,scene,no,yes,natural,,16675
+A0384,20,cashew,4+,low,beige,object,no,no,natural,,16571
+A0385,20,breadstick,4+,low,beige,object,no,no,man-made,,1735
+A0386,20,chest2,1,medium,brown,scene,no,no,man-made,,16579
+A0387,20,slipper,2-3,low,green,object,no,no,man-made,,13003
+A0388,20,collar,1,low,brown,object,no,no,man-made,,3381
+A0389,20,casserole,1,medium,yellow,object,no,no,man-made,,2503
+A0390,20,block,4+,medium,red,object,no,no,man-made,,1282
+A0391,20,dishwashing liquid,2-3,low,green,object,no,no,man-made,,4284
+A0392,20,solar panel,4+,medium,blue,scene,yes,no,man-made,,13247
+A0393,20,pickle,1,low,green,object,no,no,man-made,,10330
+A0394,20,baseball bat,2-3,medium,black,object,no,no,man-made,,16545
+A0395,20,ski pole,2-3,low,grey,object,no,no,man-made,,12911
+A0396,20,tweezers,1,low,grey,object,no,no,man-made,,15491
+A0397,20,candlestick,2-3,low,yellow,scene,no,no,man-made,,16569
+A0398,20,submarine,1,medium,grey,scene,no,no,man-made,,16714
+A0399,20,mannequin,1,medium,white,scene,no,no,man-made,,8572
+A0400,20,pepperoni,4+,medium,red,object,no,no,man-made,,10211
+A0401,21,chalice,1,medium,yellow,scene,no,no,man-made,,2657
+A0402,21,lettuce,1,low,green,object,no,no,natural,,16648
+A0403,21,panther,1,medium,black,scene,no,yes,natural,,16668
+A0404,21,casserole,1,medium,yellow,object,no,no,man-made,,2507
+A0405,21,wasp,1,medium,yellow,scene,no,yes,natural,,15903
+A0406,21,gearshift,1,low,black,object,no,no,man-made,,5866
+A0407,21,fox,1,low,orange,scene,no,yes,natural,,5602
+A0408,21,hovercraft,1,medium,blue,scene,no,no,man-made,,7123
+A0409,21,petal,4+,medium,beige,object,no,yes,natural,,10266
+A0410,21,tuning fork,1,low,grey,object,no,no,man-made,,15390
+A0411,21,chess piece,1,low,brown,object,no,no,man-made,,2782
+A0412,21,paint,1,low,yellow,object,no,no,man-made,,9694
+A0413,21,air pump,1,medium,black,scene,no,no,man-made,,63
+A0414,21,fishbowl,1,low,blue,object,no,no,man-made,,5260
+A0415,21,pogo stick,1,medium,black,scene,no,no,man-made,,10698
+A0416,21,incubator,1,medium,beige,scene,no,no,man-made,,7285
+A0417,21,pug,1,low,beige,scene,no,yes,natural,,16683
+A0418,21,treadmill,1,medium,grey,scene,no,no,man-made,,16727
+A0419,21,metal detector,4+,medium,black,scene,no,no,man-made,,16653
+A0420,21,snake,1,low,grey,object,no,yes,natural,,13091
+A0421,22,milkshake,2-3,medium,beige,scene,no,no,man-made,,8885
+A0422,22,horn,4+,medium,blue,object,no,no,man-made,,7014
+A0423,22,dishwashing liquid,1,medium,green,scene,no,no,man-made,,4281
+A0424,22,slipper,2-3,low,pink,object,no,no,man-made,,13007
+A0425,22,tea,1,low,brown,object,no,no,man-made,,14515
+A0426,22,crow,1,medium,black,scene,no,yes,natural,,16597
+A0427,22,canoe,4+,medium,red,scene,no,no,man-made,,2323
+A0428,22,inkwell,1,low,green,object,no,no,man-made,,7316
+A0429,22,clipboard,2-3,low,beige,object,no,no,man-made,,3114
+A0430,22,pepperoni,4+,medium,red,object,no,no,man-made,,10217
+A0431,22,jet,1,low,white,object,no,no,man-made,,7465
+A0432,22,jet,1,low,black,object,no,no,man-made,,7468
+A0433,22,bug,1,low,green,object,no,yes,natural,,16563
+A0434,22,snake,1,medium,brown,scene,no,yes,natural,,13090
+A0435,22,sweet potato,2-3,low,orange,object,no,no,natural,,14196
+A0436,22,blimp,1,medium,beige,scene,no,no,man-made,,1247
+A0437,22,sauerkraut,4+,low,beige,object,no,no,man-made,,12086
+A0438,22,book,1,low,beige,object,no,no,man-made,,1463
+A0439,22,jug,2-3,medium,grey,scene,no,no,man-made,,7523
+A0440,22,mannequin,4+,high,white,scene,no,no,man-made,,8575
+A0441,23,solar panel,4+,medium,blue,scene,no,no,man-made,,13248
+A0442,23,snake,1,high,black,scene,no,yes,natural,,13096
+A0443,23,record,4+,low,black,object,no,no,man-made,,11477
+A0444,23,pedal,1,low,black,object,no,no,man-made,,10056
+A0445,23,milkshake,2-3,medium,beige,scene,no,no,man-made,,8888
+A0446,23,jet,1,medium,grey,scene,no,no,man-made,,7466
+A0447,23,radish,4+,medium,red,object,no,no,natural,,16686
+A0448,23,avocado,4+,medium,black,object,no,no,natural,,410
+A0449,23,manatee,1,medium,brown,scene,no,yes,natural,,16650
+A0450,23,platypus,1,medium,brown,scene,no,yes,natural,,10617
+A0451,23,anchor,1,medium,grey,scene,no,no,man-made,,207
+A0452,23,lamb,1,medium,white,scene,no,yes,natural,,16645
+A0453,23,pudding,1,low,brown,object,no,no,man-made,,11034
+A0454,23,ratchet,4+,medium,grey,object,no,no,man-made,,11389
+A0455,23,jug,2-3,low,grey,object,no,no,man-made,,7528
+A0456,23,casserole,1,medium,orange,scene,no,no,man-made,,2500
+A0457,23,mannequin,4+,high,beige,scene,no,no,man-made,,8576
+A0458,23,ratchet,4+,low,grey,object,no,no,man-made,,11386
+A0459,23,bucket,2-3,medium,yellow,scene,no,no,man-made,,1863
+A0460,23,footprint,2-3,low,beige,object,no,no,natural,,5557
+A0461,24,skirt,1,medium,black,scene,no,no,man-made,,12936
+A0462,24,avocado,2-3,low,green,object,no,no,natural,,411
+A0463,24,clipboard,1,low,white,object,no,no,man-made,,3112
+A0464,24,hovercraft,1,medium,yellow,scene,yes,no,man-made,,7128
+A0465,24,hinge,1,low,grey,object,no,no,man-made,,6848
+A0466,24,gearshift,1,medium,grey,scene,no,no,man-made,,5862
+A0467,24,orangutan,1,high,brown,scene,no,yes,natural,,9552
+A0468,24,door,1,medium,brown,object,no,no,man-made,,4423
+A0469,24,backscratcher,1,low,beige,object,no,no,man-made,,16542
+A0470,24,sauerkraut,4+,low,white,object,no,no,man-made,,12081
+A0471,24,motherboard,1,medium,green,object,no,no,man-made,,9077
+A0472,24,cordon bleu,2-3,medium,beige,object,no,no,man-made,,16590
+A0473,24,record,1,low,black,object,no,no,man-made,,11479
+A0474,24,horse,1,medium,brown,scene,no,yes,natural,,7021
+A0475,24,fur coat,1,medium,grey,scene,no,no,man-made,,5697
+A0476,24,pickle,1,low,green,object,no,no,man-made,,10335
+A0477,24,petal,4+,low,pink,object,no,yes,natural,,10268
+A0478,24,hovercraft,1,medium,white,scene,no,no,man-made,,7120
+A0479,24,footprint,4+,low,grey,object,no,no,natural,,5555
+A0480,24,paper bag,2-3,medium,white,scene,no,no,man-made,,9844
+A0481,25,stair,4+,low,brown,object,no,no,man-made,,13614
+A0482,25,sleeping bag,1,medium,red,scene,no,no,man-made,,16705
+A0483,25,yo-yo,1,low,black,object,no,no,man-made,,16471
+A0484,25,ratchet,1,low,grey,object,no,no,man-made,,11388
+A0485,25,letter opener,1,medium,grey,object,no,no,man-made,,8118
+A0486,25,paper bag,2-3,medium,beige,object,no,no,man-made,,9849
+A0487,25,kettle,1,medium,grey,scene,no,no,man-made,,16642
+A0488,25,ski pole,2-3,low,red,object,no,no,man-made,,12914
+A0489,25,hawk,1,low,brown,object,no,yes,natural,,6676
+A0490,25,paint,4+,medium,red,object,no,no,man-made,,9693
+A0491,25,wasp,1,high,black,object,no,yes,natural,,15907
+A0492,25,solar panel,4+,medium,blue,scene,no,no,man-made,,13242
+A0493,25,caterpillar,1,low,green,object,no,yes,natural,,16573
+A0494,25,clipboard,1,medium,white,object,no,no,man-made,,3116
+A0495,25,horse,2-3,medium,brown,scene,no,yes,natural,,7025
+A0496,25,breadstick,4+,low,beige,object,no,no,man-made,,1739
+A0497,25,swan,1,medium,white,object,no,yes,natural,,14157
+A0498,25,anchor,1,medium,grey,scene,no,no,man-made,,208
+A0499,25,lumber,4+,low,beige,object,no,no,man-made,,8396
+A0500,25,fishbowl,1,medium,white,scene,no,no,man-made,,5268
+A0501,26,fox,1,low,orange,scene,no,yes,natural,,5606
+A0502,26,pepperoni,4+,medium,red,object,no,no,man-made,,10219
+A0503,26,elephant,1,medium,beige,scene,no,yes,natural,,16611
+A0504,26,horn,1,low,blue,object,no,no,man-made,,7019
+A0505,26,pickle,4+,low,green,object,no,no,man-made,,10332
+A0506,26,cupcake,1,medium,brown,object,no,no,man-made,,16600
+A0507,26,wasp,1,low,yellow,object,no,yes,natural,,15900
+A0508,26,incubator,1,medium,brown,object,no,no,man-made,,7280
+A0509,26,headrest,1,medium,grey,object,no,no,man-made,,6744
+A0510,26,rain gauge,1,medium,green,scene,no,no,man-made,,11319
+A0511,26,hawk,1,medium,brown,object,no,yes,natural,,6673
+A0512,26,record,1,low,black,object,no,no,man-made,,11470
+A0513,26,air pump,1,medium,black,object,no,no,man-made,,66
+A0514,26,folder,1,medium,orange,scene,no,no,man-made,,16616
+A0515,26,slipper,2-3,low,brown,object,no,no,man-made,,13002
+A0516,26,door,1,medium,grey,scene,no,no,man-made,,4427
+A0517,26,scallion,4+,low,green,object,no,no,natural,,16697
+A0518,26,golf cart,1,medium,beige,scene,no,no,man-made,,16623
+A0519,26,bow1,1,medium,purple,scene,no,no,man-made,,1543
+A0520,26,snake,1,medium,brown,scene,no,yes,natural,,13097
+A0521,27,centerpiece,1,medium,beige,scene,no,yes,natural,,2603
+A0522,27,horse,1,medium,brown,scene,no,yes,natural,,7026
+A0523,27,modem,1,medium,black,scene,no,no,man-made,,16655
+A0524,27,casserole,1,medium,orange,object,no,no,man-made,,2506
+A0525,27,horse,1,medium,brown,scene,no,yes,natural,,7029
+A0526,27,reel,1,medium,grey,object,no,no,man-made,,11505
+A0527,27,skirt,1,low,grey,scene,no,no,man-made,,12934
+A0528,27,motherboard,1,low,green,object,no,no,man-made,,9079
+A0529,27,patty,1,low,red,object,no,no,man-made,,9961
+A0530,27,hinge,1,low,grey,object,no,no,man-made,,6841
+A0531,27,air pump,1,medium,grey,object,no,no,man-made,,60
+A0532,27,door,1,medium,blue,scene,no,no,man-made,,4420
+A0533,27,footprint,1,low,grey,object,no,no,natural,,5550
+A0534,27,hovercraft,1,medium,white,scene,no,no,man-made,,7126
+A0535,27,tweezers,1,medium,pink,object,no,no,man-made,,15493
+A0536,27,walnut,1,low,brown,object,no,no,natural,,16734
+A0537,27,crib,1,medium,beige,scene,no,no,man-made,,16595
+A0538,27,tongs,1,low,grey,object,no,no,man-made,,16724
+A0539,27,pinball,1,high,red,object,no,no,man-made,,10415
+A0540,27,firetruck,1,medium,red,scene,no,no,man-made,,5212
+A0541,28,canoe,1,medium,white,scene,no,no,man-made,,2324
+A0542,28,thorn,2-3,low,brown,object,no,yes,natural,,14695
+A0543,28,bow1,1,medium,pink,object,no,no,man-made,,1540
+A0544,28,doorknocker,1,low,black,object,no,no,man-made,,4463
+A0545,28,tricycle,1,medium,green,scene,no,no,man-made,,15234
+A0546,28,origami,1,low,white,object,no,no,man-made,,9578
+A0547,28,bucket,1,low,white,object,no,no,man-made,,1865
+A0548,28,hockey stick,1,low,black,object,no,no,man-made,,6882
+A0549,28,casserole,1,medium,beige,object,no,no,man-made,,2509
+A0550,28,flip flop,2-3,low,red,scene,no,no,man-made,,5387
+A0551,28,jet,1,low,black,object,yes,no,man-made,,7467
+A0552,28,cheese,1,medium,yellow,object,no,no,man-made,,16577
+A0553,28,skirt,1,low,blue,scene,no,no,man-made,,12938
+A0554,28,centerpiece,1,high,pink,scene,no,yes,natural,,2601
+A0555,28,bucket,1,medium,white,scene,no,no,man-made,,1862
+A0556,28,birthday cake,1,high,pink,object,no,no,man-made,,16554
+A0557,28,cloak,1,medium,green,scene,yes,no,man-made,,3147
+A0558,28,origami,1,low,turquoise,object,no,no,man-made,,9571
+A0559,28,reel,4+,high,black,scene,no,no,man-made,,11500
+A0560,28,swan,1,low,white,scene,yes,yes,natural,,14155
+A0561,29,rain gauge,1,medium,grey,scene,no,no,man-made,,11315
+A0562,29,pecan,4+,medium,brown,object,no,no,natural,,10045
+A0563,29,souffle,1,low,beige,object,no,no,man-made,,13291
+A0564,29,swan,2-3,low,white,scene,no,yes,natural,,14150
+A0565,29,horn,1,low,brown,object,no,no,man-made,,7017
+A0566,29,bassoon,1,medium,brown,scene,no,no,man-made,,16548
+A0567,29,tiara,1,low,grey,object,no,no,man-made,,16721
+A0568,29,cloak,1,medium,brown,scene,yes,no,man-made,,3140
+A0569,29,avocado,2-3,low,green,object,no,no,natural,,412
+A0570,29,gearshift,1,medium,black,scene,no,no,man-made,,5863
+A0571,29,doorknocker,1,medium,grey,object,no,no,man-made,,4460
+A0572,29,sauerkraut,1,medium,beige,scene,no,no,man-made,,12087
+A0573,29,souffle,1,low,brown,object,no,no,man-made,,13294
+A0574,29,collar,1,low,black,object,no,no,man-made,,3380
+A0575,29,blimp,1,low,blue,object,no,no,man-made,,1240
+A0576,29,meatloaf,2-3,medium,brown,object,no,no,man-made,,16652
+A0577,29,lifesaver,1,medium,white,scene,no,no,man-made,,8167
+A0578,29,inkwell,1,low,grey,object,no,no,man-made,,7313
+A0579,29,pecan,4+,low,brown,object,no,no,natural,,10044
+A0580,29,sailboat,2-3,medium,white,scene,no,no,man-made,,16693
+A0581,30,firetruck,1,medium,red,scene,yes,no,man-made,,5217
+A0582,30,omelet,1,medium,yellow,object,no,no,man-made,,16662
+A0583,30,keyhole,1,low,grey,object,no,no,man-made,,7686
+A0584,30,tweezers,2-3,low,grey,object,no,no,man-made,,15498
+A0585,30,hoodie,1,low,white,object,no,no,man-made,,16635
+A0586,30,vial,2-3,medium,white,object,no,no,man-made,,15694
+A0587,30,spool,4+,low,beige,object,no,no,man-made,,13485
+A0588,30,punch2,1,medium,grey,scene,no,no,man-made,,16684
+A0589,30,collar,2-3,low,black,object,no,no,man-made,,3384
+A0590,30,rain gauge,1,medium,green,scene,no,no,man-made,,11310
+A0591,30,chalice,1,low,yellow,object,no,no,man-made,,2651
+A0592,30,tea,1,medium,brown,scene,no,no,man-made,,14512
+A0593,30,ratchet,4+,high,grey,object,no,no,man-made,,11382
+A0594,30,block,4+,medium,beige,object,no,no,man-made,,1287
+A0595,30,slipper,2-3,low,pink,object,no,no,man-made,,13004
+A0596,30,tea,1,low,brown,object,no,no,man-made,,14511
+A0597,30,dogfood,4+,medium,brown,object,no,no,man-made,,4322
+A0598,30,slipper,2-3,low,black,object,no,no,man-made,,13005
+A0599,30,wheat,4+,low,yellow,object,no,no,natural,,16735
+A0600,30,pedal,1,medium,black,object,no,no,man-made,,10052
+A0601,31,paper bag,1,low,beige,object,no,no,man-made,,9842
+A0602,31,record,1,medium,black,scene,no,no,man-made,,11471
+A0603,31,taillight,1,medium,red,scene,no,no,man-made,,16718
+A0604,31,coil,1,medium,brown,scene,yes,no,man-made,,3351
+A0605,31,letter opener,1,low,brown,object,no,no,man-made,,8114
+A0606,31,pretzel,2-3,medium,brown,object,no,no,man-made,,16682
+A0607,31,chalice,1,low,brown,object,no,no,man-made,,2655
+A0608,31,pecan,4+,low,brown,object,no,no,natural,,10041
+A0609,31,dagger,1,medium,grey,object,no,no,man-made,,16601
+A0610,31,air pump,4+,medium,black,scene,no,no,man-made,,65
+A0611,31,tea,1,medium,brown,scene,no,no,man-made,,14519
+A0612,31,pinball,1,high,red,object,no,no,man-made,,10410
+A0613,31,air pump,1,medium,black,scene,no,no,man-made,,64
+A0614,31,pedal,1,medium,grey,object,no,no,man-made,,10050
+A0615,31,letter opener,1,medium,grey,scene,no,no,man-made,,8112
+A0616,31,vial,1,low,brown,object,no,no,man-made,,15693
+A0617,31,ice cube,2-3,low,white,object,no,no,man-made,,16637
+A0618,31,slipper,2-3,low,green,object,no,no,man-made,,13006
+A0619,31,milkshake,2-3,medium,beige,scene,no,no,man-made,,8887
+A0620,31,dogfood,4+,high,brown,object,no,no,man-made,,4320
+A0621,32,buggy,1,medium,black,scene,no,no,man-made,,16564
+A0622,32,fishbowl,1,medium,green,scene,no,no,man-made,,5262
+A0623,32,ratchet,4+,low,grey,object,no,no,man-made,,11381
+A0624,32,ski pole,2-3,low,black,object,no,no,man-made,,12915
+A0625,32,cow,4+,medium,brown,scene,no,yes,natural,,3749
+A0626,32,saddle,1,low,brown,object,no,no,man-made,,11906
+A0627,32,milkshake,1,low,brown,object,no,no,man-made,,8884
+A0628,32,letter opener,2-3,medium,beige,scene,no,no,man-made,,8113
+A0629,32,pogo stick,1,medium,black,scene,no,no,man-made,,10690
+A0630,32,pogo stick,1,medium,black,scene,no,no,man-made,,10694
+A0631,32,keyhole,1,low,brown,object,no,no,man-made,,7682
+A0632,32,weed,4+,medium,green,scene,no,yes,natural,,16076
+A0633,32,skateboard,1,medium,grey,scene,no,no,man-made,,16703
+A0634,32,pudding,1,low,brown,object,no,no,man-made,,11039
+A0635,32,sandal,2-3,low,brown,object,no,no,man-made,,16694
+A0636,32,saddle,1,medium,brown,scene,no,no,man-made,,11903
+A0637,32,lumber,4+,medium,brown,scene,no,no,man-made,,8397
+A0638,32,ostrich,1,medium,black,scene,no,yes,natural,,16666
+A0639,32,doorknocker,1,low,grey,object,no,no,man-made,,4462
+A0640,32,paint,4+,low,red,object,no,no,man-made,,9695
+A0641,33,jug,1,low,brown,object,no,no,man-made,,7521
+A0642,33,fingerprint,1,low,grey,object,no,no,natural,,5146
+A0643,33,pear,2-3,medium,green,scene,no,no,natural,,16670
+A0644,33,hockey stick,4+,high,black,scene,yes,no,man-made,,6883
+A0645,33,hockey stick,1,low,black,object,no,no,man-made,,6881
+A0646,33,chaps,1,medium,brown,scene,no,no,man-made,,16576
+A0647,33,sandpaper,1,low,red,object,no,no,man-made,,16695
+A0648,33,block,4+,medium,red,object,no,no,man-made,,1285
+A0649,33,freezer,1,low,white,scene,no,no,man-made,,16618
+A0650,33,anchor,1,medium,black,scene,no,no,man-made,,205
+A0651,33,coil,1,low,grey,object,no,no,man-made,,3354
+A0652,33,cow,4+,medium,brown,scene,no,yes,natural,,3742
+A0653,33,wheelchair,1,low,black,object,no,no,man-made,,16736
+A0654,33,collar,1,medium,brown,object,no,no,man-made,,3388
+A0655,33,table,1,medium,brown,scene,no,no,man-made,,16717
+A0656,33,coil,1,low,grey,object,no,no,man-made,,3357
+A0657,33,jet,2-3,low,grey,scene,no,no,man-made,,7461
+A0658,33,gas mask,1,medium,black,scene,no,no,man-made,,5783
+A0659,33,crumb,4+,low,brown,object,no,no,man-made,,16599
+A0660,33,platypus,1,medium,brown,scene,no,yes,natural,,10613
+A0661,34,hawk,1,medium,brown,scene,no,yes,natural,,6670
+A0662,34,dishwashing liquid,1,medium,green,scene,no,no,man-made,,4282
+A0663,34,fur coat,1,low,brown,scene,yes,no,man-made,,5693
+A0664,34,lifesaver,1,medium,orange,scene,yes,no,man-made,,8166
+A0665,34,cow,2-3,medium,white,scene,no,yes,natural,,3740
+A0666,34,seaweed,1,medium,green,scene,no,yes,natural,,16701
+A0667,34,avocado,4+,medium,green,scene,no,no,natural,,415
+A0668,34,hot chocolate,2-3,low,brown,object,no,no,man-made,,7074
+A0669,34,ski pole,2-3,medium,black,scene,no,no,man-made,,12913
+A0670,34,enchilada,4+,medium,orange,object,no,no,man-made,,4841
+A0671,34,pogo stick,1,medium,black,scene,no,no,man-made,,10695
+A0672,34,paper bag,1,low,white,object,no,no,man-made,,9843
+A0673,34,letter opener,1,low,grey,object,no,no,man-made,,8116
+A0674,34,lumber,4+,medium,beige,object,no,no,man-made,,8390
+A0675,34,reel,1,low,brown,object,no,no,man-made,,11509
+A0676,34,yo-yo,1,low,blue,object,no,no,man-made,,16472
+A0677,34,jug,1,medium,brown,object,no,no,man-made,,7520
+A0678,34,tweezers,2-3,low,grey,object,no,no,man-made,,15499
+A0679,34,hockey stick,4+,medium,black,scene,yes,no,man-made,,6886
+A0680,34,knob,4+,low,grey,object,no,no,man-made,,7782
+A0681,35,creme brulee,1,low,orange,object,no,no,man-made,,16593
+A0682,35,bow1,4+,high,blue,object,no,no,man-made,,1546
+A0683,35,milkshake,2-3,medium,brown,object,no,no,man-made,,8886
+A0684,35,centerpiece,1,high,white,scene,no,yes,natural,,2607
+A0685,35,hot chocolate,1,medium,brown,scene,no,no,man-made,,7077
+A0686,35,book,4+,medium,beige,scene,no,no,man-made,,1465
+A0687,35,pudding,1,low,yellow,object,no,no,man-made,,11031
+A0688,35,gorilla,1,medium,black,scene,no,yes,natural,,16627
+A0689,35,patty,4+,medium,red,object,no,no,man-made,,9964
+A0690,35,centerpiece,1,high,white,scene,no,yes,natural,,2602
+A0691,35,slipper,2-3,low,white,object,no,no,man-made,,13008
+A0692,35,ratchet,2-3,low,grey,object,no,no,man-made,,11385
+A0693,35,bucket,1,medium,orange,scene,no,no,man-made,,1860
+A0694,35,spool,4+,medium,beige,object,no,no,man-made,,13489
+A0695,35,gopher,1,medium,beige,scene,no,yes,natural,,16626
+A0696,35,hawk,1,medium,brown,scene,no,yes,natural,,6672
+A0697,35,mannequin,2-3,high,white,scene,no,no,man-made,,8571
+A0698,35,pickax,1,low,black,object,no,no,man-made,,16673
+A0699,35,wallpaper,1,medium,orange,scene,no,no,man-made,,16733
+A0700,35,pedal,1,low,grey,object,no,no,man-made,,10059
+A0701,36,paint,2-3,high,blue,object,no,no,man-made,,9696
+A0702,36,pogo stick,1,medium,black,scene,no,no,man-made,,10691
+A0703,36,souffle,1,low,brown,object,no,no,man-made,,13290
+A0704,36,firetruck,1,medium,red,scene,no,no,man-made,,5219
+A0705,36,firetruck,1,medium,red,scene,no,no,man-made,,5216
+A0706,36,gearshift,1,low,black,object,no,no,man-made,,5864
+A0707,36,collar,1,medium,green,scene,no,no,man-made,,3386
+A0708,36,muffin,2-3,low,beige,object,no,no,man-made,,9176
+A0709,36,keyhole,1,low,grey,object,no,no,man-made,,7688
+A0710,36,incubator,1,medium,beige,scene,no,no,man-made,,7281
+A0711,36,spool,4+,medium,beige,object,no,no,man-made,,13488
+A0712,36,mannequin,1,medium,white,scene,no,no,man-made,,8577
+A0713,36,ladle,1,low,grey,object,no,no,man-made,,16644
+A0714,36,espresso,1,low,brown,object,no,no,man-made,,16612
+A0715,36,anchor,1,medium,black,scene,no,no,man-made,,200
+A0716,36,footprint,4+,low,beige,object,no,no,natural,,5553
+A0717,36,letter opener,1,low,brown,object,no,no,man-made,,8119
+A0718,36,solar panel,4+,medium,blue,scene,no,no,man-made,,13246
+A0719,36,jug,4+,medium,grey,object,no,no,man-made,,7527
+A0720,36,ear,1,low,beige,object,no,yes,natural,,4697
+A0721,37,crepe,1,medium,yellow,object,no,no,man-made,,16594
+A0722,37,petal,4+,low,red,object,no,yes,natural,,10264
+A0723,37,pickle,1,medium,green,object,no,no,man-made,,10333
+A0724,37,slipper,2-3,low,black,object,no,no,man-made,,13000
+A0725,37,reel,2-3,medium,grey,object,no,no,man-made,,11501
+A0726,37,enchilada,4+,medium,orange,object,no,no,man-made,,4845
+A0727,37,breadstick,4+,medium,beige,object,no,no,man-made,,1738
+A0728,37,fruit,4+,high,red,object,no,no,natural,,16620
+A0729,37,solar panel,4+,medium,blue,scene,no,no,man-made,,13240
+A0730,37,pickle,4+,medium,green,object,no,no,man-made,,10336
+A0731,37,urn,1,low,beige,object,no,no,man-made,,15582
+A0732,37,hawk,1,low,brown,object,no,yes,natural,,6677
+A0733,37,cloak,1,high,grey,scene,yes,no,man-made,,3142
+A0734,37,tricycle,1,medium,blue,scene,no,no,man-made,,15236
+A0735,37,fox,1,medium,orange,scene,no,yes,natural,,5607
+A0736,37,yo-yo,2-3,low,green,object,yes,no,natural,,16474
+A0737,37,avocado,2-3,low,green,object,no,no,natural,,414
+A0738,37,turkey,1,medium,brown,scene,no,yes,natural,,16729
+A0739,37,caviar,4+,low,black,object,no,no,man-made,,2552
+A0740,37,doorknocker,1,low,brown,object,no,no,man-made,,4465
+A0741,38,hinge,1,low,brown,object,no,no,man-made,,6840
+A0742,38,ski pole,4+,low,grey,object,no,no,man-made,,12919
+A0743,38,piglet,1,medium,brown,scene,no,yes,natural,,16676
+A0744,38,jeep,1,medium,grey,scene,no,no,man-made,,16639
+A0745,38,patty,2-3,low,red,object,no,no,man-made,,9969
+A0746,38,snowshoe,2-3,low,yellow,object,no,no,man-made,,16708
+A0747,38,dogfood,4+,low,brown,object,no,no,man-made,,4323
+A0748,38,enchilada,2-3,medium,orange,scene,no,no,man-made,,4842
+A0749,38,gas mask,1,low,black,object,no,no,man-made,,5789
+A0750,38,bucket,1,low,white,object,no,no,man-made,,1866
+A0751,38,anchor,1,high,black,scene,no,no,man-made,,204
+A0752,38,bow1,1,medium,pink,object,no,no,man-made,,1541
+A0753,38,keyhole,1,low,blue,object,no,no,man-made,,7687
+A0754,38,pocketknife,1,medium,grey,object,no,no,man-made,,16678
+A0755,38,origami,1,low,blue,object,no,no,man-made,,9576
+A0756,38,pogo stick,1,medium,black,scene,no,no,man-made,,10697
+A0757,38,inkwell,1,medium,grey,object,no,no,man-made,,7312
+A0758,38,block,2-3,low,beige,object,no,no,man-made,,1280
+A0759,38,platypus,1,medium,brown,scene,yes,yes,natural,,10611
+A0760,38,block,4+,high,green,scene,no,no,man-made,,1284
+A0761,39,clipboard,1,low,beige,object,no,no,man-made,,3117
+A0762,39,hovercraft,1,medium,red,scene,no,no,man-made,,7121
+A0763,39,chopsticks,2-3,medium,brown,object,no,no,man-made,,16581
+A0764,39,balance beam,1,medium,brown,scene,no,no,man-made,,16543
+A0765,39,cd player,1,low,grey,object,no,no,man-made,,16574
+A0766,39,blimp,1,low,white,object,no,no,man-made,,1245
+A0767,39,horse,1,medium,black,scene,no,yes,natural,,7024
+A0768,39,lightning bug,1,medium,yellow,object,no,yes,natural,,16649
+A0769,39,muffin,1,low,beige,object,no,no,man-made,,9170
+A0770,39,hot chocolate,1,medium,brown,object,no,no,man-made,,7071
+A0771,39,chess piece,4+,medium,brown,scene,no,no,man-made,,2787
+A0772,39,platypus,1,medium,brown,scene,no,yes,natural,,10615
+A0773,39,keyhole,1,low,brown,object,no,no,man-made,,7685
+A0774,39,hinge,1,low,yellow,object,no,no,man-made,,6847
+A0775,39,bucket,1,medium,grey,scene,no,no,man-made,,1869
+A0776,39,skirt,1,low,blue,object,no,no,man-made,,12931
+A0777,39,weed,4+,medium,green,scene,no,yes,natural,,16074
+A0778,39,corkscrew,1,low,brown,object,no,no,man-made,,3603
+A0779,39,book,4+,medium,blue,scene,no,no,man-made,,1464
+A0780,39,breadstick,4+,low,beige,object,no,no,man-made,,1731
+A0781,40,pudding,2-3,medium,brown,scene,no,no,man-made,,11032
+A0782,40,pudding,1,low,yellow,object,no,no,man-made,,11038
+A0783,40,rain gauge,1,low,grey,object,no,no,man-made,,11318
+A0784,40,incubator,1,medium,brown,scene,no,no,man-made,,7287
+A0785,40,spool,4+,medium,white,object,no,no,man-made,,13483
+A0786,40,collar,1,medium,pink,object,no,no,man-made,,3385
+A0787,40,pinball,4+,high,red,scene,no,no,man-made,,10419
+A0788,40,pogo stick,1,medium,black,scene,no,no,man-made,,10692
+A0789,40,fur coat,1,low,brown,object,no,no,man-made,,5699
+A0790,40,origami,1,low,white,object,no,no,man-made,,9572
+A0791,40,horn,1,medium,brown,object,no,no,man-made,,7013
+A0792,40,wasp,1,low,black,object,no,yes,natural,,15904
+A0793,40,train car,1,medium,green,scene,no,no,man-made,,15127
+A0794,40,cloak,1,medium,brown,scene,no,no,man-made,,3143
+A0795,40,cat,1,medium,brown,scene,no,yes,natural,,16572
+A0796,40,basketball,1,low,brown,object,no,no,man-made,,16547
+A0797,40,pogo stick,1,medium,red,scene,no,no,man-made,,10693
+A0798,40,keyhole,1,low,brown,object,no,no,man-made,,7683
+A0799,40,lifesaver,1,medium,orange,scene,no,no,man-made,,8162
+A0800,40,tuning fork,1,low,grey,object,no,no,man-made,,15393
+A0801,41,bow1,4+,high,blue,object,no,no,man-made,,1545
+A0802,41,skirt,1,medium,black,scene,no,no,man-made,,12937
+A0803,41,flip flop,2-3,low,turquoise,object,no,no,man-made,,5383
+A0804,41,seaplane,1,medium,white,scene,no,no,man-made,,12376
+A0805,41,snake,1,medium,black,scene,no,yes,natural,,13094
+A0806,41,dogfood,4+,low,brown,object,no,no,man-made,,4321
+A0807,41,tricycle,1,medium,pink,scene,no,no,man-made,,15235
+A0808,41,pinball,1,high,red,object,no,no,man-made,,10414
+A0809,41,flip flop,2-3,low,pink,object,no,no,man-made,,5389
+A0810,41,jug,1,medium,grey,scene,no,no,man-made,,7522
+A0811,41,unicycle,1,low,black,object,no,no,man-made,,16730
+A0812,41,rhinoceros,1,medium,grey,scene,no,yes,natural,,16689
+A0813,41,hyena,1,medium,brown,scene,no,yes,natural,,7187
+A0814,41,popsicle,1,low,red,object,no,no,man-made,,16680
+A0815,41,doorknocker,1,low,grey,object,no,no,man-made,,4464
+A0816,41,sweet potato,4+,medium,orange,scene,no,no,natural,,14193
+A0817,41,dragonfly,1,medium,green,object,no,yes,natural,,16604
+A0818,41,lifesaver,1,medium,red,object,no,no,man-made,,8165
+A0819,41,orangutan,2-3,medium,brown,scene,no,yes,natural,,9558
+A0820,41,tuning fork,4+,low,grey,object,no,no,man-made,,15398
+A0821,42,paper bag,1,low,brown,object,no,no,man-made,,9847
+A0822,42,lifesaver,1,medium,red,object,no,no,man-made,,8160
+A0823,42,knob,1,low,grey,object,no,no,man-made,,7788
+A0824,42,lumber,4+,high,brown,scene,no,no,man-made,,8398
+A0825,42,cheetah,1,medium,beige,scene,no,yes,natural,,16578
+A0826,42,doorknocker,1,low,brown,object,no,no,man-made,,4468
+A0827,42,yo-yo,1,low,red,object,no,no,man-made,,16478
+A0828,42,spool,1,low,black,object,no,no,man-made,,13480
+A0829,42,wasp,2-3,medium,black,object,no,yes,natural,,15909
+A0830,42,muffin,4+,low,brown,object,no,no,man-made,,9174
+A0831,42,tuning fork,1,low,grey,object,no,no,man-made,,15391
+A0832,42,petal,4+,low,pink,object,no,yes,natural,,10269
+A0833,42,collar,1,medium,blue,object,no,no,man-made,,3382
+A0834,42,scallop,2-3,medium,brown,object,no,no,man-made,,16698
+A0835,42,anchor,1,medium,brown,object,no,no,man-made,,206
+A0836,42,gearshift,1,medium,grey,object,no,no,man-made,,5869
+A0837,42,corkscrew,1,low,grey,object,no,no,man-made,,3609
+A0838,42,beaver,1,medium,brown,scene,no,yes,natural,,16551
+A0839,42,bench,1,high,beige,scene,no,no,man-made,,16552
+A0840,42,cobra,1,medium,brown,scene,no,yes,natural,,16585
+A0841,43,fingerprint,1,low,black,object,no,no,natural,,5140
+A0842,43,swan,2-3,medium,white,scene,no,yes,natural,,14158
+A0843,43,seaplane,2-3,medium,white,scene,no,no,man-made,,12377
+A0844,43,inkwell,1,low,grey,object,no,no,man-made,,7319
+A0845,43,saddle,1,medium,brown,scene,no,no,man-made,,11907
+A0846,43,clipboard,4+,low,white,object,no,no,man-made,,3115
+A0847,43,record,1,low,black,object,no,no,man-made,,11474
+A0848,43,pecan,4+,low,brown,object,no,no,natural,,10046
+A0849,43,chime,1,medium,beige,scene,no,no,man-made,,16580
+A0850,43,orangutan,1,low,brown,object,no,yes,natural,,9556
+A0851,43,hockey stick,1,low,black,object,no,no,man-made,,6884
+A0852,43,letter opener,1,low,grey,object,no,no,man-made,,8110
+A0853,43,bow1,1,low,white,object,no,no,man-made,,1549
+A0854,43,lifesaver,1,medium,orange,scene,no,no,man-made,,8168
+A0855,43,fox,1,medium,orange,scene,no,yes,natural,,5604
+A0856,43,hovercraft,1,medium,white,scene,no,no,man-made,,7129
+A0857,43,knob,1,low,black,object,no,no,man-made,,7781
+A0858,43,chess piece,1,low,beige,object,no,no,man-made,,2784
+A0859,43,door,1,medium,brown,scene,no,no,man-made,,4422
+A0860,43,bucket,1,medium,grey,object,no,no,man-made,,1867
+A0861,44,enchilada,2-3,low,orange,object,no,no,man-made,,4840
+A0862,44,blimp,1,medium,blue,scene,no,no,man-made,,1244
+A0863,44,lampshade,1,low,beige,object,no,no,man-made,,16646
+A0864,44,clipboard,1,low,beige,object,no,no,man-made,,3111
+A0865,44,knob,4+,low,grey,object,no,no,man-made,,7783
+A0866,44,hyena,1,medium,beige,scene,no,yes,natural,,7184
+A0867,44,saddle,1,medium,brown,object,no,no,man-made,,11901
+A0868,44,lifesaver,1,medium,red,scene,no,no,man-made,,8169
+A0869,44,milkshake,1,low,beige,object,no,no,man-made,,8880
+A0870,44,reel,2-3,medium,brown,object,no,no,man-made,,11503
+A0871,44,ski pole,2-3,low,red,object,no,no,man-made,,12918
+A0872,44,patty,4+,low,red,object,no,no,man-made,,9965
+A0873,44,chess piece,1,low,white,object,no,no,man-made,,2783
+A0874,44,chain,1,medium,grey,object,no,no,man-made,,16575
+A0875,44,muffin,4+,medium,yellow,object,no,no,man-made,,9171
+A0876,44,hinge,1,low,grey,object,no,no,man-made,,6849
+A0877,44,seaplane,1,medium,white,scene,no,no,man-made,,12371
+A0878,44,milkshake,1,medium,brown,scene,no,no,man-made,,8883
+A0879,44,pepperoni,4+,low,red,object,no,no,man-made,,10216
+A0880,44,seaplane,1,medium,yellow,scene,no,no,man-made,,12379
+A0881,45,yo-yo,1,low,orange,object,no,no,man-made,,16476
+A0882,45,collar,1,medium,turquoise,object,no,no,man-made,,3383
+A0883,45,rain gauge,1,medium,grey,scene,no,no,man-made,,11317
+A0884,45,mannequin,4+,medium,white,scene,no,no,man-made,,8570
+A0885,45,ratchet,4+,high,grey,object,no,no,man-made,,11380
+A0886,45,sausage,4+,low,brown,object,no,no,man-made,,16696
+A0887,45,robot,1,medium,white,scene,no,no,man-made,,16690
+A0888,45,pepper1,4+,low,black,object,no,no,natural,,16671
+A0889,45,pogo stick,1,medium,blue,scene,no,no,man-made,,10696
+A0890,45,train car,1,medium,brown,scene,no,yes,natural,,15124
+A0891,45,hockey stick,2-3,medium,pink,object,no,no,man-made,,6889
+A0892,45,hyena,1,medium,grey,object,no,no,man-made,,7188
+A0893,45,origami,1,low,orange,object,no,no,man-made,,9579
+A0894,45,pedal,1,medium,pink,object,no,no,man-made,,10054
+A0895,45,tea,2-3,high,beige,scene,no,no,man-made,,14518
+A0896,45,coil,1,low,black,object,no,no,man-made,,3356
+A0897,45,centerpiece,1,medium,brown,scene,no,no,man-made,,2600
+A0898,45,record,1,low,black,object,no,no,man-made,,11473
+A0899,45,train car,1,medium,brown,scene,no,no,man-made,,15128
+A0900,45,platypus,1,medium,brown,scene,no,yes,natural,,10614
+A0901,46,anchor,1,medium,grey,scene,no,no,man-made,,203
+A0902,46,batter,1,medium,beige,object,no,no,man-made,,16550
+A0903,46,orangutan,1,medium,brown,object,no,yes,natural,,9555
+A0904,46,breadstick,4+,low,beige,object,no,no,man-made,,1736
+A0905,46,urn,1,medium,beige,object,no,no,man-made,,15584
+A0906,46,ice pack,1,low,blue,object,no,no,man-made,,16638
+A0907,46,jug,1,low,grey,object,no,no,man-made,,7524
+A0908,46,weed,4+,medium,green,scene,no,yes,natural,,16077
+A0909,46,sweet potato,4+,low,orange,object,no,no,natural,,14190
+A0910,46,laundry basket,1,medium,white,object,no,no,man-made,,16647
+A0911,46,orangutan,2-3,medium,brown,scene,no,yes,natural,,9554
+A0912,46,rain gauge,1,medium,grey,scene,no,no,man-made,,11314
+A0913,46,pepperoni,4+,medium,red,object,no,no,man-made,,10215
+A0914,46,caviar,4+,low,orange,object,no,no,man-made,,2554
+A0915,46,vial,4+,low,grey,object,no,no,man-made,,15696
+A0916,46,pudding,1,low,brown,object,no,no,man-made,,11037
+A0917,46,muffin,4+,medium,beige,object,no,no,man-made,,9178
+A0918,46,tricycle,1,medium,red,scene,no,no,man-made,,15238
+A0919,46,saddle,1,medium,brown,object,no,no,man-made,,11908
+A0920,46,chess piece,2-3,low,beige,object,no,no,man-made,,2785
+A0921,47,chess piece,4+,low,white,object,no,no,man-made,,2786
+A0922,47,ear,1,medium,beige,object,no,yes,natural,,4693
+A0923,47,highchair,1,low,red,object,no,no,man-made,,16634
+A0924,47,snake,1,medium,grey,scene,no,yes,natural,,13095
+A0925,47,hyena,1,medium,brown,scene,no,yes,natural,,7180
+A0926,47,sweet potato,2-3,low,orange,object,no,no,natural,,14191
+A0927,47,fingerprint,1,low,grey,object,no,no,natural,,5145
+A0928,47,patty,1,low,orange,object,no,no,man-made,,9960
+A0929,47,record,1,medium,black,object,no,no,man-made,,11478
+A0930,47,saddle,1,medium,brown,object,no,no,man-made,,11909
+A0931,47,pecan,4+,medium,brown,object,no,no,natural,,10048
+A0932,47,stair,1,medium,brown,scene,no,no,man-made,,13616
+A0933,47,tweezers,1,low,grey,object,no,no,man-made,,15492
+A0934,47,fur coat,1,medium,pink,scene,no,no,man-made,,5696
+A0935,47,ratchet,4+,medium,grey,object,no,no,man-made,,11387
+A0936,47,hovercraft,1,medium,yellow,scene,no,no,man-made,,7124
+A0937,47,cow,4+,medium,brown,scene,no,yes,natural,,3746
+A0938,47,knob,4+,low,white,object,no,no,man-made,,7785
+A0939,47,horse,1,medium,brown,scene,no,yes,natural,,7028
+A0940,47,tea,1,low,orange,object,no,no,man-made,,14514
+A0941,48,horn,2-3,medium,grey,scene,no,no,man-made,,7012
+A0942,48,inkwell,1,low,black,object,no,no,man-made,,7314
+A0943,48,orangutan,1,medium,brown,scene,no,yes,natural,,9557
+A0944,48,pecan,4+,low,brown,object,no,no,natural,,10047
+A0945,48,paper bag,1,low,beige,object,no,no,man-made,,9840
+A0946,48,cow,4+,medium,black,scene,no,yes,natural,,3743
+A0947,48,blimp,1,low,white,scene,no,no,man-made,,1248
+A0948,48,pickle,2-3,low,green,object,no,no,man-made,,10338
+A0949,48,dessert,2-3,medium,red,object,no,no,man-made,,16603
+A0950,48,garlic,2-3,low,beige,object,no,no,natural,,16621
+A0951,48,caviar,2-3,low,black,object,no,no,man-made,,2558
+A0952,48,thorn,1,low,purple,object,no,yes,natural,,14694
+A0953,48,headrest,1,low,grey,object,no,no,man-made,,6742
+A0954,48,horse,1,medium,white,scene,no,yes,natural,,7027
+A0955,48,spoon,1,low,grey,object,no,no,man-made,,16710
+A0956,48,breadstick,4+,medium,beige,object,no,no,man-made,,1737
+A0957,48,seaplane,1,medium,white,scene,no,no,man-made,,12372
+A0958,48,headrest,1,medium,grey,object,no,no,man-made,,6746
+A0959,48,gearshift,1,medium,black,object,no,no,man-made,,5860
+A0960,48,reel,1,low,grey,object,no,no,man-made,,11506
+A0961,49,pepperoni,4+,medium,red,object,no,no,man-made,,10210
+A0962,49,coil,1,medium,brown,object,no,no,man-made,,3353
+A0963,49,headscarf,1,low,pink,object,no,no,man-made,,16633
+A0964,49,weed,1,medium,green,scene,no,yes,natural,,16070
+A0965,49,hinge,1,medium,grey,object,no,no,man-made,,6846
+A0966,49,paper bag,1,low,white,object,no,no,man-made,,9848
+A0967,49,origami,1,medium,pink,object,no,no,man-made,,9577
+A0968,49,hovercraft,2-3,medium,grey,scene,no,no,man-made,,7127
+A0969,49,block,4+,low,brown,object,no,no,man-made,,1288
+A0970,49,saddle,1,medium,brown,object,no,no,man-made,,11902
+A0971,49,canoe,4+,medium,red,scene,no,no,man-made,,2329
+A0972,49,stair,1,low,brown,object,no,no,man-made,,13610
+A0973,49,pudding,1,low,beige,object,no,no,man-made,,11033
+A0974,49,casserole,1,medium,orange,object,no,no,man-made,,2502
+A0975,49,urn,2-3,medium,blue,object,no,no,man-made,,15587
+A0976,49,pinball,1,high,black,object,no,no,man-made,,10418
+A0977,49,gearshift,1,medium,black,object,no,no,man-made,,5868
+A0978,49,fishbowl,1,medium,green,object,no,no,man-made,,5263
+A0979,49,reel,2-3,medium,grey,object,no,no,man-made,,11508
+A0980,49,orangutan,2-3,medium,brown,scene,no,yes,natural,,9551
+A0981,50,patty,2-3,low,red,object,no,no,man-made,,9967
+A0982,50,motherboard,1,low,green,object,no,no,man-made,,9070
+A0983,50,solar panel,4+,low,blue,scene,yes,no,man-made,,13245
+A0984,50,banana,2-3,low,yellow,object,no,no,natural,,16544
+A0985,50,reel,1,low,grey,object,no,no,man-made,,11504
+A0986,50,jet,1,low,grey,scene,no,no,man-made,,7464
+A0987,50,motherboard,1,medium,green,object,no,no,man-made,,9072
+A0988,50,horn,2-3,low,grey,object,no,no,man-made,,7010
+A0989,50,hawk,1,low,brown,scene,no,yes,natural,,6674
+A0990,50,firetruck,1,medium,red,scene,no,no,man-made,,5218
+A0991,50,footprint,1,low,grey,object,no,no,natural,,5551
+A0992,50,fur coat,1,low,white,object,no,no,man-made,,5691
+A0993,50,gas mask,1,medium,brown,object,no,no,man-made,,5784
+A0994,50,pecan,4+,low,brown,object,no,no,natural,,10040
+A0995,50,yo-yo,1,medium,blue,object,no,no,man-made,,16477
+A0996,50,hot chocolate,1,medium,brown,object,no,no,man-made,,7072
+A0997,50,saddle,1,medium,brown,scene,no,no,man-made,,11900
+A0998,50,pinball,1,high,black,object,no,no,man-made,,10413
+A0999,50,coil,4+,low,grey,object,no,no,man-made,,3350
+A1000,50,anchor,1,medium,brown,object,no,no,man-made,,209
+A1001,51,motherboard,1,medium,green,object,no,no,man-made,,9074
+A1002,51,pocket,1,medium,blue,object,no,no,man-made,,16677
+A1003,51,saddle,1,medium,black,scene,no,no,man-made,,11905
+A1004,51,eel,1,medium,grey,scene,no,yes,natural,,16609
+A1005,51,urn,1,low,green,object,no,no,man-made,,15581
+A1006,51,skirt,1,medium,white,object,no,no,man-made,,12935
+A1007,51,coconut,1,low,brown,object,no,no,natural,,16586
+A1008,51,spool,2-3,low,beige,object,no,no,man-made,,13482
+A1009,51,fishbowl,1,medium,green,object,no,no,man-made,,5267
+A1010,51,clipboard,1,medium,beige,object,no,no,man-made,,3110
+A1011,51,platypus,1,medium,brown,scene,no,yes,natural,,10610
+A1012,51,rain gauge,1,low,green,object,no,no,man-made,,11311
+A1013,51,gearshift,1,medium,black,object,no,no,man-made,,5865
+A1014,51,corkscrew,2-3,medium,brown,object,no,no,man-made,,3604
+A1015,51,door,1,medium,brown,scene,no,no,man-made,,4426
+A1016,51,hawk,1,medium,brown,scene,no,yes,natural,,6675
+A1017,51,enchilada,4+,medium,orange,object,no,no,man-made,,4844
+A1018,51,pinball,1,high,black,object,no,no,man-made,,10411
+A1019,51,ear,1,medium,beige,object,no,yes,natural,,4695
+A1020,51,ratchet,1,low,grey,object,no,no,man-made,,11383
+A1021,52,incubator,1,high,beige,object,no,no,man-made,,7282
+A1022,52,chess piece,1,low,brown,object,no,no,man-made,,2781
+A1023,52,television,1,low,grey,object,no,no,man-made,,16720
+A1024,52,skirt,1,medium,blue,object,no,no,man-made,,12932
+A1025,52,footprint,1,low,beige,object,no,no,natural,,5556
+A1026,52,snake,1,medium,black,scene,no,yes,natural,,13092
+A1027,52,tea,1,low,orange,object,no,no,man-made,,14510
+A1028,52,centerpiece,1,medium,pink,scene,no,yes,man-made,,2606
+A1029,52,dreidel,1,low,white,object,no,no,man-made,,16605
+A1030,52,patty,2-3,low,pink,object,no,no,man-made,,9963
+A1031,52,lumber,4+,high,brown,scene,no,no,man-made,,8395
+A1032,52,pickle,4+,medium,green,object,no,no,man-made,,10339
+A1033,52,origami,4+,high,blue,scene,no,no,man-made,,9570
+A1034,52,solar panel,4+,medium,blue,scene,yes,no,man-made,,13243
+A1035,52,vial,1,low,grey,object,no,no,man-made,,15690
+A1036,52,rain gauge,1,medium,blue,scene,no,no,man-made,,11313
+A1037,52,vial,1,low,grey,object,no,no,man-made,,15697
+A1038,52,t-shirt,1,medium,white,object,no,no,man-made,,16716
+A1039,52,pinball,1,high,green,object,no,no,man-made,,10417
+A1040,52,sweet potato,4+,low,brown,object,no,no,natural,,14198
+A1041,53,thorn,4+,low,brown,object,no,yes,natural,,14697
+A1042,53,sauerkraut,1,low,white,object,no,no,man-made,,12082
+A1043,53,casserole,1,medium,orange,object,no,no,man-made,,2508
+A1044,53,gas mask,1,medium,brown,object,no,no,man-made,,5786
+A1045,53,stair,1,low,brown,object,no,no,man-made,,13618
+A1046,53,tricycle,2-3,medium,turquoise,scene,no,no,man-made,,15232
+A1047,53,corkscrew,1,medium,green,object,no,no,man-made,,3605
+A1048,53,pickle,4+,low,green,object,no,no,man-made,,10331
+A1049,53,footprint,2-3,low,beige,object,no,no,natural,,5552
+A1050,53,paper bag,4+,low,beige,object,no,no,man-made,,9845
+A1051,53,ear,1,medium,beige,object,no,yes,natural,,4696
+A1052,53,jug,2-3,low,blue,object,no,no,man-made,,7526
+A1053,53,blimp,1,medium,white,scene,no,no,man-made,,1241
+A1054,53,casserole,1,medium,yellow,object,no,no,man-made,,2501
+A1055,53,lumber,4+,high,brown,scene,no,no,man-made,,8394
+A1056,53,milkshake,2-3,medium,beige,object,no,no,man-made,,8882
+A1057,53,inkwell,1,low,green,object,no,no,man-made,,7317
+A1058,53,ear,1,medium,pink,object,no,yes,natural,,4690
+A1059,53,horn,2-3,medium,grey,object,no,no,man-made,,7011
+A1060,53,tool,4+,medium,grey,object,no,no,man-made,,16725
+A1061,54,mannequin,1,high,black,scene,no,no,man-made,,8579
+A1062,54,ear,1,medium,beige,object,no,yes,natural,,4699
+A1063,54,pudding,1,low,brown,object,no,no,man-made,,11035
+A1064,54,fingerprint,1,low,grey,object,no,no,natural,,5141
+A1065,54,eagle,1,low,brown,scene,no,yes,natural,,16608
+A1066,54,corkscrew,1,low,grey,object,no,no,man-made,,3607
+A1067,54,fox,1,medium,brown,scene,no,yes,natural,,5601
+A1068,54,slide,1,medium,blue,scene,no,no,man-made,,16706
+A1069,54,ski pole,2-3,low,grey,object,no,no,man-made,,12910
+A1070,54,incubator,1,high,beige,object,no,no,man-made,,7289
+A1071,54,thorn,1,low,brown,object,no,yes,natural,,14692
+A1072,54,bike,1,medium,black,scene,no,no,man-made,,16553
+A1073,54,avocado,2-3,low,green,object,no,no,natural,,413
+A1074,54,hovercraft,1,medium,white,scene,no,no,man-made,,7122
+A1075,54,gas mask,1,medium,grey,object,no,no,man-made,,5788
+A1076,54,avocado,4+,low,green,object,no,no,natural,,418
+A1077,54,mannequin,1,low,white,object,no,no,man-made,,8574
+A1078,54,bow1,2-3,medium,red,object,no,no,man-made,,1547
+A1079,54,pedal,1,medium,black,object,no,no,man-made,,10055
+A1080,54,origami,1,low,turquoise,object,no,no,man-made,,9573
+A1081,55,keyhole,1,low,brown,object,no,no,man-made,,7681
+A1082,55,duffel bag,1,low,green,object,no,no,man-made,,16607
+A1083,55,seaplane,1,medium,white,scene,no,no,man-made,,12378
+A1084,55,mosquito,1,medium,brown,object,no,yes,natural,,16656
+A1085,55,gearshift,1,low,black,object,no,no,man-made,,5867
+A1086,55,canoe,1,medium,green,scene,no,no,man-made,,2327
+A1087,55,coffee bean,4+,low,brown,object,no,no,man-made,,16587
+A1088,55,knob,2-3,low,beige,object,no,no,man-made,,7784
+A1089,55,bow1,1,low,purple,object,no,no,man-made,,1544
+A1090,55,pickle,4+,medium,green,object,no,no,man-made,,10334
+A1091,55,ear,1,medium,beige,object,no,yes,natural,,4694
+A1092,55,door,1,medium,beige,scene,no,no,man-made,,4424
+A1093,55,horn,4+,high,grey,object,no,no,man-made,,7015
+A1094,55,hovercraft,1,medium,green,scene,no,no,man-made,,7125
+A1095,55,jet,1,medium,black,scene,no,no,man-made,,7469
+A1096,55,swan,1,medium,white,scene,no,yes,natural,,14152
+A1097,55,mannequin,4+,high,white,scene,no,no,man-made,,8573
+A1098,55,dishwashing liquid,1,low,yellow,object,no,no,man-made,,4286
+A1099,55,air pump,1,medium,black,object,no,no,man-made,,62
+A1100,55,lumber,4+,medium,yellow,scene,no,no,man-made,,8391
+A1101,56,muff,1,medium,pink,object,no,no,man-made,,16657
+A1102,56,caviar,4+,low,black,object,no,no,man-made,,2556
+A1103,56,egg,4+,low,brown,object,no,no,natural,,16610
+A1104,56,caviar,4+,low,orange,object,no,no,man-made,,2559
+A1105,56,coil,1,low,brown,object,no,no,man-made,,3358
+A1106,56,brace,1,low,black,object,no,no,man-made,,16560
+A1107,56,enchilada,4+,medium,orange,object,no,no,man-made,,4849
+A1108,56,air pump,1,medium,grey,scene,no,no,man-made,,69
+A1109,56,headrest,1,medium,grey,object,no,no,man-made,,6745
+A1110,56,grenade,1,low,brown,object,no,no,man-made,,16629
+A1111,56,breadstick,4+,medium,beige,object,no,no,man-made,,1732
+A1112,56,hot chocolate,1,low,brown,object,no,no,man-made,,7070
+A1113,56,spool,4+,high,white,object,no,no,man-made,,13486
+A1114,56,tick,1,medium,brown,object,no,yes,natural,,16722
+A1115,56,motherboard,1,medium,blue,object,no,no,man-made,,9078
+A1116,56,flip flop,2-3,low,red,object,no,no,man-made,,5388
+A1117,56,breadbox,1,medium,brown,scene,no,no,man-made,,16562
+A1118,56,stair,1,medium,grey,scene,no,no,man-made,,13612
+A1119,56,tweezers,2-3,low,grey,object,no,no,man-made,,15497
+A1120,56,clipboard,1,medium,beige,scene,no,no,man-made,,3113
+A1121,57,gas mask,1,high,grey,scene,no,no,man-made,,5787
+A1122,57,dishwashing liquid,2-3,medium,blue,object,no,no,man-made,,4289
+A1123,57,goose,1,medium,brown,scene,no,yes,natural,,16625
+A1124,57,cloak,1,medium,turquoise,scene,no,no,man-made,,3149
+A1125,57,dishwashing liquid,1,low,blue,object,no,no,man-made,,4288
+A1126,57,cow,1,medium,black,scene,no,yes,natural,,3741
+A1127,57,lumber,4+,high,brown,scene,no,no,man-made,,8393
+A1128,57,slipper,2-3,low,beige,object,no,no,man-made,,13009
+A1129,57,avocado,2-3,medium,green,scene,no,no,natural,,419
+A1130,57,spool,4+,low,beige,object,no,no,man-made,,13487
+A1131,57,orangutan,1,medium,brown,scene,no,yes,natural,,9559
+A1132,57,knob,1,low,white,object,no,no,man-made,,7787
+A1133,57,block,2-3,medium,brown,object,no,no,man-made,,1289
+A1134,57,cloak,1,medium,purple,object,no,no,man-made,,3144
+A1135,57,breadstick,2-3,medium,beige,object,no,no,man-made,,1730
+A1136,57,caviar,4+,high,black,scene,no,no,man-made,,2551
+A1137,57,tea,1,medium,brown,scene,no,no,man-made,,14513
+A1138,57,footprint,1,low,beige,object,no,no,natural,,5554
+A1139,57,souffle,1,low,brown,object,no,no,man-made,,13293
+A1140,57,headrest,1,medium,grey,object,no,no,man-made,,6749
+A1141,58,flip flop,2-3,low,pink,object,no,no,man-made,,5380
+A1142,58,tube top,1,medium,yellow,object,no,no,man-made,,16728
+A1143,58,tuning fork,4+,medium,grey,object,no,no,man-made,,15396
+A1144,58,fingerprint,1,low,grey,object,no,no,natural,,5148
+A1145,58,book,4+,medium,brown,object,no,no,man-made,,1462
+A1146,58,chalice,1,medium,brown,object,no,no,man-made,,2654
+A1147,58,stair,1,low,brown,object,no,no,man-made,,13617
+A1148,58,pudding,1,low,brown,object,no,no,man-made,,11030
+A1149,58,pecan,4+,low,brown,object,no,no,natural,,10042
+A1150,58,drum,1,medium,blue,object,no,no,man-made,,16606
+A1151,58,lifesaver,1,medium,red,scene,no,no,man-made,,8164
+A1152,58,bucket,1,medium,black,object,no,no,man-made,,1868
+A1153,58,motherboard,1,medium,grey,object,no,no,man-made,,9073
+A1154,58,popcorn,4+,medium,white,object,no,no,man-made,,16679
+A1155,58,flamingo,1,medium,pink,scene,no,yes,natural,,16615
+A1156,58,thorn,4+,low,green,object,no,yes,natural,,14693
+A1157,58,seaplane,1,low,white,scene,no,no,man-made,,12374
+A1158,58,fur coat,1,low,brown,object,no,no,man-made,,5694
+A1159,58,sweet potato,2-3,medium,orange,object,no,no,natural,,14192
+A1160,58,horse,1,medium,brown,scene,no,yes,natural,,7023
+A1161,59,cloak,1,medium,blue,scene,no,no,man-made,,3145
+A1162,59,face mask,1,low,white,object,no,no,man-made,,16613
+A1163,59,book,4+,medium,brown,object,no,no,man-made,,1469
+A1164,59,canoe,1,medium,black,scene,no,no,man-made,,2321
+A1165,59,avocado,2-3,low,green,object,no,no,natural,,416
+A1166,59,swan,1,medium,white,scene,no,yes,natural,,14153
+A1167,59,firetruck,1,medium,red,scene,no,no,man-made,,5211
+A1168,59,canoe,1,medium,blue,scene,no,no,man-made,,2322
+A1169,59,sauerkraut,1,medium,white,object,no,no,man-made,,12085
+A1170,59,canoe,1,medium,red,scene,no,no,man-made,,2326
+A1171,59,cloak,1,high,grey,scene,no,no,man-made,,3141
+A1172,59,inkwell,1,medium,brown,object,no,no,man-made,,7310
+A1173,59,enchilada,2-3,medium,orange,object,no,no,man-made,,4843
+A1174,59,swan,2-3,medium,white,scene,no,yes,natural,,14151
+A1175,59,tweezers,1,low,grey,object,no,no,man-made,,15490
+A1176,59,air pump,1,medium,brown,object,no,no,man-made,,61
+A1177,59,bok choy,2-3,low,green,object,no,no,natural,,16557
+A1178,59,slipper,2-3,low,brown,object,no,no,man-made,,13001
+A1179,59,souffle,1,low,yellow,object,no,no,man-made,,13299
+A1180,59,paper bag,2-3,medium,beige,object,no,no,man-made,,9846
+A1181,60,dishwashing liquid,2-3,medium,yellow,object,no,no,man-made,,4287
+A1182,60,pudding,1,medium,brown,object,no,no,man-made,,11036
+A1183,60,hot chocolate,2-3,medium,brown,object,no,no,man-made,,7073
+A1184,60,urn,1,low,brown,object,no,no,man-made,,15589
+A1185,60,horn,4+,medium,grey,object,no,no,man-made,,7018
+A1186,60,muffin,4+,medium,orange,object,no,no,man-made,,9175
+A1187,60,motherboard,1,medium,green,object,no,no,man-made,,9071
+A1188,60,firetruck,2-3,medium,red,scene,no,no,man-made,,5210
+A1189,60,spool,4+,medium,beige,object,no,no,man-made,,13481
+A1190,60,letter opener,1,medium,grey,object,no,no,man-made,,8117
+A1191,60,door,1,medium,brown,scene,no,no,man-made,,4428
+A1192,60,hyena,1,medium,brown,scene,no,yes,natural,,7182
+A1193,60,calamari,4+,medium,beige,object,no,no,man-made,,16568
+A1194,60,snake,1,medium,grey,scene,no,yes,natural,,13093
+A1195,60,hot chocolate,1,low,brown,object,no,no,man-made,,7078
+A1196,60,chalice,1,low,blue,object,no,no,man-made,,2653
+A1197,60,fork,1,medium,grey,object,no,no,man-made,,16617
+A1198,60,reel,1,low,grey,object,no,no,man-made,,11502
+A1199,60,origami,4+,high,yellow,object,no,no,man-made,,9574
+A1200,60,book,1,low,black,object,no,no,man-made,,1467
