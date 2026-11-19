@@ -1,0 +1,11 @@
+field,type,values,used_in_paper,note
+image_id,id,A0001...,yes,annotation sheet id
+gid,int,0-16739,yes,0-16539 training images; 16540-16739 test images
+concept,text,THINGS concept name,yes,
+m_count,ordinal,0=none;1=one;2=two-three;3=four or more,yes,quadratic-weighted kappa
+m_clutter,ordinal,1=plain background;2=moderate;3=cluttered,yes,quadratic-weighted kappa
+m_colour,nominal,13 basic colour terms,yes,dominant colour of the main object
+m_scene,binary,0=object;1=scene,yes,
+m_cropped,binary,0=whole object;1=cropped,no,excluded (kappa 0.08)
+m_animate,binary,0=inanimate;1=animate,yes,
+m_natural,binary,0=man-made;1=natural,yes,

@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+mne
+torch
+transformers
+diffusers
+accelerate
+huggingface_hub
+open_clip_torch
+scikit-image
+matplotlib
+seaborn
+openpyxl

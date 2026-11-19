@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or the annotations, please cite them as below."
+title: "Brain or Prior: An Attribute-Level Audit of Hallucination in EEG-to-Image Reconstruction"
+type: software
+authors:
+  - family-names: Sayem
+    given-names: Md. Abu
+    orcid: "https://orcid.org/0009-0008-9183-2246"
+    email: mdabusayemedu@gmail.com
+  - family-names: Kabir
+    given-names: Redwan Sharafat
+repository-code: "https://github.com/ASAbuSayem/EEG-Image-Hallucination-Audit"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-20"
+keywords: [EEG, image reconstruction, brain decoding, hallucination, diffusion models, THINGS-EEG2, Alljoined-1.6M, consumer EEG]

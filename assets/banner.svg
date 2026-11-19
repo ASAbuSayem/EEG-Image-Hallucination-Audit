@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1b33"/><stop offset="1" stop-color="#1f3864"/>
+    </linearGradient>
+    <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.2"/></filter>
+  </defs>
+  <rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+  <!-- brain (left) -->
+  <g filter="url(#rough)" fill="none" stroke="#9fd3ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 170c-40-6-58-46-34-76 4-34 46-52 74-36 22-26 70-22 84 8 34-4 58 26 46 56 24 24 8 66-26 70-6 34-50 50-78 30-28 18-72 2-66-52z"/>
+    <path d="M190 108c10 18 6 36-10 46M236 104c-8 22 4 40 24 46M206 160c18 6 26 24 18 42M168 196c16-4 30 4 34 18"/>
+  </g>
+  <!-- EEG wave -->
+  <path filter="url(#rough)" d="M300 170 q12-40 24 0 t24 0 t24 0 q10 -60 22 0 t22 0 t22 0" fill="none" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+  <!-- split arrow -->
+  <g fill="none" stroke="#e8eef8" stroke-width="3.5" stroke-linecap="round" filter="url(#rough)">
+    <path d="M440 170h60"/><path d="M500 170c30 0 40-60 80-60"/><path d="M500 170c30 0 40 60 80 60"/>
+    <path d="M572 102l10 8-12 6M572 222l10 8-12 6"/>
+  </g>
+  <!-- two badges -->
+  <g font-size="22" font-weight="bold">
+    <rect x="590" y="84" width="150" height="50" rx="25" fill="#2b6cb0" opacity="0.95"/>
+    <text x="665" y="116" text-anchor="middle" fill="#fff">brain</text>
+    <rect x="590" y="206" width="150" height="50" rx="25" fill="#7c3aed" opacity="0.95"/>
+    <text x="665" y="238" text-anchor="middle" fill="#fff">prior</text>
+  </g>
+  <!-- title -->
+  <text x="780" y="150" font-size="54" font-weight="bold" fill="#ffffff">Brain or Prior</text>
+  <text x="782" y="192" font-size="21" fill="#cfe0f5">Auditing hallucination in EEG-to-image</text>
+  <text x="782" y="220" font-size="21" fill="#cfe0f5">reconstruction, one attribute at a time</text>
+  <text x="782" y="262" font-size="16" fill="#8fb3dc" font-family="Helvetica, Arial, sans-serif">THINGS-EEG2 · Alljoined-1.6M · 19 attributes</text>
+</svg>

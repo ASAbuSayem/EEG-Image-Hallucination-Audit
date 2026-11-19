@@ -1,0 +1,7 @@
+dataset,condition,pixcorr,ssim,clip_2way
+all,category_true,0.038,0.166,0.989
+all,oracle,0.082,0.189,1.0
+alljoined,category_decoded,0.005,0.164,0.617
+alljoined,eeg,0.022,0.194,0.73
+things,category_decoded,0.012,0.153,0.713
+things,eeg,0.027,0.203,0.862
