@@ -1,0 +1,10 @@
+*.npy
+*.npz
+*.parquet
+*.jpg
+*.jpeg
+data/raw/
+data/images/
+.env
+kaggle.json
+.ipynb_checkpoints/
