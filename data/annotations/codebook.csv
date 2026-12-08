@@ -1,11 +1,11 @@
-field,type,values,used_in_paper,note
-image_id,id,A0001...,yes,annotation sheet id
-gid,int,0-16739,yes,0-16539 training images; 16540-16739 test images
-concept,text,THINGS concept name,yes,
-m_count,ordinal,0=none;1=one;2=two-three;3=four or more,yes,quadratic-weighted kappa
-m_clutter,ordinal,1=plain background;2=moderate;3=cluttered,yes,quadratic-weighted kappa
-m_colour,nominal,13 basic colour terms,yes,dominant colour of the main object
-m_scene,binary,0=object;1=scene,yes,
-m_cropped,binary,0=whole object;1=cropped,no,excluded (kappa 0.08)
-m_animate,binary,0=inanimate;1=animate,yes,
-m_natural,binary,0=man-made;1=natural,yes,
+field,type,allowed_values,definition,used_in_analysis,agreement
+ann_id,id,A0001-A1200 (rater A); R0001-R0240 (rater B),Annotation sheet id,yes,
+gid,integer,0-16739,Global image id (0-16539 training; 16540-16739 test),yes,
+concept,text,THINGS concept name,Concept shown in the image,yes,
+m_count,ordinal,1; 2-3; 4+,Number of instances of the main object,yes,Quadratic-weighted kappa 0.91
+m_clutter,ordinal,low; medium; high,Background clutter,yes,Quadratic-weighted kappa 0.53
+m_colour,nominal,beige; black; blue; brown; green; grey; orange; pink; purple; red; turquoise; white; yellow,Dominant colour of the main object,yes,Kappa 0.77
+m_scene,binary,object; scene,Single object versus scene,yes,Kappa 0.59
+m_cropped,binary,no; yes,Main object cut by the image border,no,Excluded (kappa 0.08)
+m_animate,binary,no; yes,Main object is a living thing,yes,Kappa 0.98
+m_natural,binary,man-made; natural,Natural versus man-made,yes,Kappa 0.95
