@@ -5,7 +5,8 @@
   <img src="https://img.shields.io/badge/annotations-CC%20BY%204.0-7c3aed">
   <img src="https://img.shields.io/badge/datasets-THINGS--EEG2%20%7C%20Alljoined--1.6M-d97706">
   <img src="https://img.shields.io/badge/runs%20on-Kaggle%20T4-20beff">
-  <img src="https://img.shields.io/badge/paper-preprint%20in%20preparation-lightgrey">
+  <a href="https://doi.org/10.5281/zenodo.24972005"><img src="https://img.shields.io/badge/data%20DOI-10.5281%2Fzenodo.24972005-1682D4"></a>
+  <img src="https://img.shields.io/badge/paper-under%20review-lightgrey">
 </p>
 
 **Brain or Prior: An Attribute-Level Audit of Hallucination in EEG-to-Image Reconstruction**
@@ -76,12 +77,15 @@ Alljoined-1.6M is gated on Hugging Face: accept its terms and add your token as 
 
 ## Citation
 
+Annotations, attributes and audit results are archived on Zenodo: [doi:10.5281/zenodo.24972005](https://doi.org/10.5281/zenodo.24972005)
+
+
 ```bibtex
 @misc{sayem2026brainorprior,
   title  = {Brain or Prior: An Attribute-Level Audit of Hallucination in EEG-to-Image Reconstruction},
   author = {Sayem, Md. Abu},
   year   = {2026},
-  note   = {Preprint in preparation},
+  note   = {Manuscript under review},
   url    = {https://github.com/ASAbuSayem/EEG-Image-Hallucination-Audit}
 }
 ```

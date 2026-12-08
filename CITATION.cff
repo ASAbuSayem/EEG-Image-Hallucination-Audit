@@ -7,8 +7,12 @@ authors:
     given-names: Md. Abu
     orcid: "https://orcid.org/0009-0008-9183-2246"
     email: mdabusayemedu@gmail.com
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24972005"
+    description: "Annotations, visual attributes and audit results (Zenodo)"
 repository-code: "https://github.com/ASAbuSayem/EEG-Image-Hallucination-Audit"
 license: MIT
 version: "1.0.0"
-date-released: "2026-11-20"
+date-released: "2026-12-08"
 keywords: [EEG, image reconstruction, brain decoding, hallucination, diffusion models, THINGS-EEG2, Alljoined-1.6M, consumer EEG]
